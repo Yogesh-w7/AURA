@@ -1,483 +1,82 @@
-# AURA – AI Healthcare Assistant with Interactive 3D Avatar
+<div align="center">
 
-An AI-powered healthcare education assistant that combines conversational AI, medical query processing, multilingual text-to-speech, and an interactive 3D avatar to make health information more accessible through voice-based interaction.
+  <img src="https://res.cloudinary.com/dyelgucps/image/upload/v1797928981/Gemini_Generated_Image_ywq3na.png" alt="AURA Logo" width="220" />
 
-<p align="center">
+  <h1>AURA — AI Healthcare Assistant with Interactive 3D Avatar</h1>
 
-  **AI Healthcare · Conversational Systems · 3D Avatar · Voice Interaction**
+  <p>
+    <strong>Conversational AI · Multilingual Speech · Real-Time Lip-Sync · Interactive 3D Avatar</strong>
+  </p>
 
-</p>
+  <p>
+    <a href="#-live-demonstrations"><img src="https://img.shields.io/badge/Watch-Demo%20Videos-00D8FF?style=for-the-badge&logo=video&logoColor=black" alt="Watch Demo Videos" /></a>
+    <a href="#-system-architecture"><img src="https://img.shields.io/badge/Architecture-Full--Stack%20AI-0A192F?style=for-the-badge&logo=diagramsdotnet&logoColor=00D8FF" alt="Architecture" /></a>
+    <a href="#-local-setup--installation"><img src="https://img.shields.io/badge/Setup-Quick%20Start-10B981?style=for-the-badge&logo=rocket&logoColor=white" alt="Quick Start" /></a>
+  </p>
+
+  <p>
+    <img src="https://img.shields.io/badge/Frontend-React%20%7C%20Three.js%20%7C%20R3F-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+    <img src="https://img.shields.io/badge/Backend-Node.js%20%7C%20Express-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+    <img src="https://img.shields.io/badge/Medical%20API-Python%20%7C%20FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+    <img src="https://img.shields.io/badge/LLM-Groq%20API-F55036?style=flat-square" alt="Groq API" />
+    <img src="https://img.shields.io/badge/Audio%20%26%20Sync-gTTS%20%7C%20Kokoro%20%7C%20Rhubarb-8B5CF6?style=flat-square" alt="Audio" />
+  </p>
+
+</div>
 
 ---
 
-## Overview
+## 📖 Overview
 
-AURA is a full-stack AI healthcare assistant designed to provide general health education through a conversational 3D avatar.
+**AURA** is a full-stack AI healthcare education assistant that pairs conversational language models with a real-time, voice-enabled **3D avatar**. Rather than presenting health information as plain text, AURA processes queries across English, Hindi, and Hinglish, synthesizes natural speech, generates phoneme-accurate mouth cues, and animates a 3D companion directly in the browser.
 
-The application integrates a React-based frontend with a Node.js backend and a Python FastAPI medical service. It uses Groq-hosted language models for general conversational responses and a separate medical API for medical-mode requests.
+> **Disclaimer:** AURA is an experimental healthcare education project. It does not provide medical diagnoses, prescriptions, or clinical advice. In an emergency in India, call **112** immediately.
 
-AURA also includes a multilingual speech-generation pipeline and automated lip-sync generation, allowing the avatar to speak responses with synchronized facial animations.
+---
 
-The project was developed as an exploration of integrating AI, healthcare-oriented conversational systems, speech technologies, and real-time 3D interfaces.
+## 🎬 Live Demonstrations
 
-## Key Features
+Explore both the real application screen recording and the AI-generated presentation showcase below:
 
-- **AI-Powered Conversations:** Generates healthcare education responses using Groq LLM APIs.
-- **Interactive 3D Avatar:** Displays conversational responses through a 3D avatar using Three.js and React Three Fiber.
-- **Multilingual Interaction:** Supports English, Hindi, and Hinglish in tested conversational and speech workflows.
-- **Text-to-Speech:** Converts generated responses into audio using gTTS, with Kokoro as a fallback provider.
-- **Automated Lip Synchronization:** Uses FFmpeg and Rhubarb Lip Sync to generate phoneme-based mouth animation data.
-- **Medical Query Processing:** Integrates a Python FastAPI service for handling medical-mode requests.
-- **Image Upload Support:** Accepts medical-related image uploads for processing through the medical API.
-- **Safety-Oriented Responses:** Includes instructions for avoiding definitive diagnoses, personalized medication dosages, and unsupported medical claims.
-- **Emergency Awareness:** Instructs the assistant to direct users to India's emergency number (112) for possible emergencies.
+| 🎥 Real Application Screen Recording | ✨ AI Presentation Showcase |
+| :---: | :---: |
+| <video src="https://res.cloudinary.com/dyelgucps/video/upload/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4" controls width="100%"></video> | <video src="https://res.cloudinary.com/dyelgucps/video/upload/v1797928440/aura_fja96a.mp4" controls width="100%"></video> |
+| **[▶ Open Screen Recording in Browser](https://res.cloudinary.com/dyelgucps/video/upload/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4)**<br><sub>Actual UI, multilingual chat, and real-time 3D lip-sync</sub> | **[▶ Open Presentation Video in Browser](https://res.cloudinary.com/dyelgucps/video/upload/v1797928440/aura_fja96a.mp4)**<br><sub>Product overview and visual walkthrough</sub> |
 
-## System Architecture
+---
 
-AURA follows a modular architecture in which the frontend, Node.js backend, and Python medical service communicate through HTTP APIs.
+## ✨ Key Capabilities
+
+- **🧠 Dual-Mode AI Conversations:** Routes general wellness chats through **Groq LLM APIs** (`Llama 3.1 8B Instant` / `Mixtral 8x7B`) and specialized health queries through a dedicated **Python FastAPI Medical Service**.
+- **🧍 Interactive 3D Avatar:** Built with **Three.js** and **React Three Fiber**, complete with dynamic facial expressions, camera controls, and idle/speaking animations.
+- **🌐 Multilingual Support (EN / HI / Hinglish):** Heuristic script and keyword detection automatically selects matching voice profiles for English, Devanagari Hindi, and Hinglish.
+- **🗣️ Resilient Text-to-Speech Pipeline:** Synthesizes audio via **gTTS** with automatic failover to **Kokoro TTS**, normalized and merged with **FFmpeg**.
+- **👄 Automated Phoneme Lip-Sync:** Processes generated audio with **Rhubarb Lip Sync** to output frame-accurate JSON mouth cues for the 3D avatar.
+- **🖼️ Medical Image Upload:** Accepts multipart image uploads (up to **5 MB**) via Multer and forwards them to the FastAPI medical pipeline.
+- **🛡️ Safety & Emergency Guardrails:** Enforces educational framing without clinical diagnoses and directs users to India's **112** emergency helpline when urgent symptoms appear.
+
+---
+
+## 🏗️ System Architecture
 
 ```mermaid
 flowchart TD
-    A[User] --> B[React Frontend]
-    B --> C[Interactive 3D Avatar]
+    A[👤 User Input: Text / Voice / Image] --> B[⚛️ React + R3F Frontend]
+    B <--> C[🧍 Interactive 3D Avatar]
+    B -->|REST / Multipart| D[🟢 Node.js Express Backend]
 
-    B --> D[Node.js Express Backend]
+    D -->|General Chat| E[⚡ Groq LLM API]
+    D -->|Medical Mode| F[🐍 Python FastAPI Medical Service]
 
-    D --> E[Groq LLM API]
-    D --> F[Python FastAPI Medical Service]
+    E --> G[📦 Avatar Message Formatter]
+    F --> G
 
-    F --> G[Medical Response Processing]
+    G --> H[🔊 TTS Engine: gTTS]
+    H -.->|Fallback| I[🎙️ Kokoro TTS]
 
-    E --> H[Response Processing]
-    G --> H
+    H --> J[🎛️ FFmpeg Audio Normalization]
+    I --> J
 
-    H --> I[Text-to-Speech Pipeline]
-
-    I --> J[gTTS]
-    I -. Fallback .-> K[Kokoro TTS]
-
-    J --> L[FFmpeg]
-    K --> L
-
-    L --> M[Rhubarb Lip Sync]
-    M --> N[Audio + Lip-Sync Data]
-
-    N --> B
-    B --> C
-```
-
-### Request Processing
-
-1. The user submits a text query or uploads an image through the frontend.
-2. The Node.js Express backend receives the request.
-3. In general chat mode, the backend sends the conversation to the Groq API.
-4. In medical mode, the request is forwarded to the Python FastAPI medical service.
-5. The response is converted into avatar-friendly message objects.
-6. The text-to-speech pipeline generates audio using gTTS, with Kokoro as a fallback.
-7. FFmpeg handles audio conversion and preparation.
-8. Rhubarb Lip Sync generates JSON-based mouth-cue data from the audio.
-9. The backend returns text, audio, and lip-sync data to the frontend.
-10. The frontend uses the response to animate the 3D avatar.
-
-## Technology Stack
-
-| Component | Technologies |
-|---|---|
-| Frontend | React.js, JavaScript |
-| 3D Graphics | Three.js, React Three Fiber |
-| Backend | Node.js, Express.js |
-| Medical API | Python, FastAPI |
-| Language Models | Groq API |
-| Primary LLM | Llama 3.1 8B Instant (configured default) |
-| Fallback LLM | Mixtral 8x7B (configured default) |
-| Text-to-Speech | gTTS, Kokoro |
-| Audio Processing | FFmpeg |
-| Lip Synchronization | Rhubarb Lip Sync |
-| HTTP Communication | REST APIs, Axios |
-| Image Upload | Multer |
-
-## Voice and Avatar Pipeline
-
-One of AURA's main components is its speech-to-avatar pipeline.
-
-### 1. Text-to-Speech
-
-The backend converts generated text into audio using Google Text-to-Speech (gTTS).
-
-Kokoro is configured as a secondary provider if gTTS fails.
-
-### 2. Audio Processing
-
-FFmpeg is used for audio conversion, including WAV and MP3 processing, normalization, and merging of audio chunks.
-
-### 3. Lip-Sync Generation
-
-Rhubarb Lip Sync analyzes the generated audio and produces JSON output containing mouth-cue timings.
-
-This data is returned to the frontend for avatar animation.
-
-### 4. Multilingual Support
-
-The backend includes language detection for:
-
-- English
-- Hindi (Devanagari)
-- Hinglish (Hindi words written using Latin characters)
-
-Language detection is rule-based, using Devanagari character detection and a list of common Hinglish words.
-
-**Note:** Language identification is heuristic rather than a dedicated language-detection model. Voice selection depends on the detected language.
-
-## API Endpoints
-
-The Node.js backend exposes the following endpoints:
-
-| Method | Endpoint | Purpose |
-|---|---|---|
-| GET | `/` | Backend status |
-| GET | `/health` | Backend and medical API health information |
-| GET | `/voices` | Retrieves available ElevenLabs voices when configured |
-| POST | `/chat` | Main conversational endpoint |
-| POST | `/api/medical/chat` | Medical API proxy |
-
-### Main Chat Endpoint
-
-`POST /chat`
-
-Example request:
-
-```json
-{
-  "message": "What is dehydration?",
-  "medical": true
-}
-```
-
-The `medical` parameter determines whether the request is routed through the medical service.
-
-The endpoint returns an array of messages containing fields such as:
-
-- `text`
-- `audio`
-- `audio_mime`
-- `lipsync`
-- `facialExpression`
-- `animation`
-
-Audio is returned as Base64-encoded data.
-
-### Image Upload
-
-The chat endpoint also supports image uploads using multipart/form-data.
-
-The configured maximum image size is **5 MB**.
-
-Uploaded images are forwarded to the Python medical service for processing.
-
-## Performance Testing
-
-AURA was evaluated through local backend testing to examine request completion, audio generation, lip-sync generation, and backend stability.
-
-### Sequential Request Testing
-
-A five-request sequential test produced the following results:
-
-| Metric | Result |
-|---|---:|
-| Successful requests | 5/5 |
-| Total generated messages | 29 |
-| Audio outputs generated | 29/29 |
-| Lip-sync outputs generated | 29/29 |
-| Average request completion time | 36.61 seconds |
-| Minimum request time | 30.31 seconds |
-| Maximum request time | 45.71 seconds |
-
-<details>
-<summary><strong>Detailed test results</strong></summary>
-
-| Request | Status | Messages | Audio | Lip-sync | Time |
-|---|---|---:|---:|---:|---:|
-| 1 | PASS | 6 | 6 | 6 | 35.13s |
-| 2 | PASS | 6 | 6 | 6 | 45.71s |
-| 3 | PASS | 6 | 6 | 6 | 40.19s |
-| 4 | PASS | 5 | 5 | 5 | 31.69s |
-| 5 | PASS | 6 | 6 | 6 | 30.31s |
-
-</details>
-
-### Additional Backend Performance Test
-
-An earlier local test measured Python response-generation latency separately from the speech-processing pipeline.
-
-| Metric | Result |
-|---|---:|
-| Test requests | 4 |
-| Average response-generation time | 2.37 seconds |
-| Minimum | 1.77 seconds |
-| Maximum | 2.81 seconds |
-
-These measurements represent a separate test and should not be compared directly with complete chat-request times.
-
-### 30-Request Stability Test
-
-A separate 30-request test produced:
-
-| Metric | Result |
-|---|---:|
-| Total requests | 30 |
-| Successful | 21 |
-| Failed | 9 |
-| Success rate | 70% |
-| Average time of successful requests | 15.49 seconds |
-| Median (p50) | 10.60 seconds |
-| Observed p95 | 36.26 seconds |
-
-The backend became unreachable during the test after the initial successful requests.
-
-This indicates that additional work is required to improve long-running request stability and resource management. The test does not establish production-scale capacity or concurrent-user performance.
-
-**Testing environment:** Local Windows 11 development environment.
-
-## Project Structure
-
-The repository is organized around separate frontend and backend components.
-
-```text
-AURA/
-│
-├── frontend/
-│   ├── public/
-│   ├── src/
-│   │   ├── components/
-│   │   ├── ...
-│   │   └── ...
-│   ├── package.json
-│   └── ...
-│
-├── backend/
-│   ├── index.js
-│   ├── audios/
-│   ├── package.json
-│   └── ...
-│
-├── medical-backend/
-│   ├── medical_api.py
-│   ├── requirements.txt
-│   └── ...
-│
-├── screenshots/
-│
-├── .gitignore
-└── README.md
-```
-
-*The structure above is illustrative. Adjust directory and file names to match the actual repository.*
-
-## Local Setup and Installation
-
-AURA is currently designed to run as a local development application.
-
-### Prerequisites
-
-Install the following tools:
-
-- Node.js and npm
-- Python
-- FFmpeg
-- Rhubarb Lip Sync
-- Git
-
-You also need a Groq API key.
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/Yogesh-w7/AORA.git
-```
-
-```bash
-cd AORA
-```
-
-### 2. Install Frontend Dependencies
-
-```bash
-cd frontend
-npm install
-```
-
-Start the frontend using the command configured in its package.json.
-
-For a Vite-based development setup:
-
-```bash
-npm run dev
-```
-
-### 3. Configure the Node.js Backend
-
-Navigate to the backend directory:
-
-```bash
-cd backend
-npm install
-```
-
-Create a `.env` file:
-
-```env
-PORT=3000
-
-GROQ_API_KEY=your_groq_api_key
-
-PRIMARY_MODEL=llama-3.1-8b-instant
-FALLBACK_MODEL=mixtral-8x7b-32768
-
-MEDICAL_API_URL=http://127.0.0.1:8001
-
-KOKORO_PY_URL=http://127.0.0.1:5002/tts
-
-FFMPEG_PATH=ffmpeg
-RHUBARB_PATH=rhubarb
-```
-
-Make sure the configured model identifiers are available to your Groq account. The model names above are the defaults in the backend source, not a guarantee of current provider availability.
-
-Start the backend using the appropriate npm script, or:
-
-```bash
-node index.js
-```
-
-### 4. Start the Python Medical Service
-
-Navigate to the medical-backend directory.
-
-Install its dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-Start the FastAPI service using the entry point configured in the project:
-
-```bash
-python -m uvicorn medical_api:app --host 127.0.0.1 --port 8001
-```
-
-### 5. Start the Kokoro Service (Optional)
-
-If using Kokoro as the secondary TTS provider, start its Python service and make sure it exposes the configured `/tts` endpoint.
-
-Default URL:
-
-```text
-http://127.0.0.1:5002/tts
-```
-
-### 6. Verify the Backend
-
-Open:
-
-```text
-http://localhost:3000/health
-```
-
-The health endpoint reports the Node backend status and whether the medical API, FFmpeg, and Rhubarb are available.
-
-## Configuration and Environment Variables
-
-| Variable | Purpose |
-|---|---|
-| `PORT` | Node.js backend port |
-| `GROQ_API_KEY` | Groq API authentication |
-| `PRIMARY_MODEL` | Primary language model |
-| `FALLBACK_MODEL` | Fallback language model |
-| `MEDICAL_API_URL` | Python medical service URL |
-| `MEDICAL_API_TIMEOUT` | Medical API request timeout |
-| `KOKORO_PY_URL` | Kokoro TTS service endpoint |
-| `KOKORO_TIMEOUT` | Kokoro request timeout |
-| `KOKORO_EN_VOICE` | English Kokoro voice |
-| `KOKORO_HI_VOICE` | Hindi Kokoro voice |
-| `FFMPEG_PATH` | FFmpeg executable path |
-| `RHUBARB_PATH` | Rhubarb executable path |
-| `TTS_CONCURRENCY` | TTS processing concurrency |
-| `KOKORO_CONCURRENCY` | Kokoro processing concurrency |
-
-Keep API keys and other credentials in environment variables. Never commit `.env` files to GitHub.
-
-## Screenshots and Demonstration
-
-Screenshots and recorded demonstrations can be added to the repository to show the actual application interface and functionality.
-
-Suggested screenshots:
-
-1. `screenshots/homepage.png` – Main AURA interface.
-2. `screenshots/avatar.png` – Interactive 3D avatar.
-3. `screenshots/chat.png` – AI healthcare conversation.
-4. `screenshots/voice.png` – Voice interaction.
-5. `screenshots/medical-response.png` – Medical-mode response.
-
-### Application Preview
-
-Add screenshots here once uploaded:
-
-```markdown
-![AURA Interface](screenshots/homepage.png)
-
-![3D Avatar](screenshots/avatar.png)
-
-![AI Conversation](screenshots/chat.png)
-```
-
-### Demo Video
-
-Add your demonstration video or a link to your hosted video here once available.
-
-## Limitations and Future Improvements
-
-AURA is a development-stage project and has not been validated for clinical use.
-
-Current limitations:
-
-- Backend stability needs further improvement under repeated requests.
-- Speech generation and lip-sync processing increase total response time.
-- Hinglish detection uses predefined word matching and may not identify every mixed-language sentence correctly.
-- Medical responses are AI-generated educational information and should not be treated as professional medical advice.
-- Image processing depends on the capabilities of the connected Python medical service.
-- The complete application has not been deployed as a publicly available production service.
-
-### Future Improvements
-
-- Improve backend stability and request lifecycle management.
-- Reduce audio-generation and lip-sync processing latency.
-- Improve multilingual language detection.
-- Add automated API and integration tests.
-- Improve error handling and monitoring.
-- Optimize the 3D avatar rendering and animation pipeline.
-- Explore lightweight deployment options for individual services.
-
-## Medical Disclaimer
-
-AURA is an experimental healthcare education project.
-
-It is not a substitute for a qualified healthcare professional and does not provide clinically validated diagnoses or treatment recommendations.
-
-Users should consult qualified medical professionals for health concerns. In a possible emergency in India, contact emergency services at **112**.
-
-## Developer
-
-**Yogesh Waghmare**
-
-Computer Science Engineering Graduate | AI & Full-Stack Development
-
-- GitHub: [Yogesh-w7](https://github.com/Yogesh-w7)
-- Project Repository: [AURA](https://github.com/Yogesh-w7/AORA)
-
----
-
-<p align="center">
-
-  **Built to explore the intersection of AI, healthcare, voice technology, and interactive 3D experiences.**
-
-</p>
+    J --> K[👄 Rhubarb Lip Sync]
+    K --> L[📤 JSON Payload: Text + Base64 Audio + Mouth Cues]
+    L --> B
