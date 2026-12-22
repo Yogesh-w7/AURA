@@ -1,7 +1,7 @@
 <div align="center">
 
   <a href="https://github.com/Yogesh-w7/AORA">
-    <img src="https://res.cloudinary.com/dyelgucps/image/upload/w_320,f_auto,q_auto/v1797928981/Gemini_Generated_Image_ywq3na.png" alt="AURA Logo" width="140" />
+    <img src="https://res.cloudinary.com/dyelgucps/image/upload/w_440,f_auto,q_auto/v1797928981/Gemini_Generated_Image_ywq3na.png" alt="AURA Logo" width="210" />
   </a>
 
   <h1>AURA — AI Healthcare Assistant with Interactive 3D Avatar</h1>
@@ -30,35 +30,24 @@
   </p>
 
   <p>
-    <img src="https://img.shields.io/badge/React-1E293B?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-    <img src="https://img.shields.io/badge/Three.js-0F172A?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
-    <img src="https://img.shields.io/badge/Node.js-15803D?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-    <img src="https://img.shields.io/badge/Express.js-1E293B?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
-    <img src="https://img.shields.io/badge/Python-1D4ED8?style=flat-square&logo=python&logoColor=white" alt="Python" />
-    <img src="https://img.shields.io/badge/FastAPI-0F766E?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-    <img src="https://img.shields.io/badge/Groq_LLM-C2410C?style=flat-square" alt="Groq LLM" />
-    <img src="https://img.shields.io/badge/FFmpeg-166534?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
-  </p>
-
-  <p>
-    <a href="#overview">Overview</a> •
-    <a href="#video-demonstrations">Demos</a> •
-    <a href="#key-capabilities">Capabilities</a> •
-    <a href="#system-architecture">Architecture</a> •
-    <a href="#api-reference">API</a> •
-    <a href="#performance-benchmarks">Benchmarks</a> •
-    <a href="#quick-start">Quick Start</a> •
-    <a href="#engineering-roadmap">Roadmap</a>
+    <a href="#overview">Overview</a>  • 
+    <a href="#video-demonstrations">Demos</a>  • 
+    <a href="#technology-stack">Tech Stack</a>  • 
+    <a href="#key-capabilities">Capabilities</a>  • 
+    <a href="#system-architecture">Architecture</a>  • 
+    <a href="#api-reference">API</a>  • 
+    <a href="#performance-benchmarks">Benchmarks</a>  • 
+    <a href="#quick-start">Quick Start</a>
   </p>
 
   <br />
 
-  <a href="https://res.cloudinary.com/dyelgucps/image/upload/v1797849234/Screenshot_2026-03-22_101419_j56n2s.png">
-    <img src="https://res.cloudinary.com/dyelgucps/image/upload/w_1000,f_auto,q_auto/v1797849234/Screenshot_2026-03-22_101419_j56n2s.png" alt="AURA Interactive 3D Interface" width="92%" />
+  <a href="https://res.cloudinary.com/dyelgucps/image/upload/v1797849234/Screenshot_2026-03-22_101419_j56n2s.png" title="Click to view full-resolution screenshot">
+    <img src="https://res.cloudinary.com/dyelgucps/image/upload/w_900,f_auto,q_auto/v1797849234/Screenshot_2026-03-22_101419_j56n2s.png" alt="AURA Interactive 3D Interface" width="68%" />
   </a>
 
   <br />
-  <sub><em>AURA — Interactive 3D healthcare interface featuring conversational AI, multilingual interaction, and synchronized avatar speech animation.</em></sub>
+  <sub><em>AURA — Interactive 3D healthcare interface featuring conversational AI, multilingual interaction, and synchronized avatar speech animation. (Click image for full resolution.)</em></sub>
 
 </div>
 
@@ -115,6 +104,74 @@ Instead of returning plain chat bubbles, AURA speaks its responses through a 3D 
 
 ---
 
+## Technology Stack
+
+<table>
+  <tr>
+    <td width="22%"><strong>Frontend & 3D</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/React-1E293B?style=flat-square&logo=react&logoColor=61DAFB" alt="React" title="React" />
+      <img src="https://img.shields.io/badge/JavaScript-FACC15?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" title="JavaScript" />
+      <img src="https://img.shields.io/badge/Three.js-0F172A?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" title="Three.js" />
+      <img src="https://img.shields.io/badge/React_Three_Fiber-1E293B?style=flat-square&logo=react&logoColor=white" alt="React Three Fiber" title="React Three Fiber" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Backend Gateway</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Node.js-15803D?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" title="Node.js" />
+      <img src="https://img.shields.io/badge/Express.js-1E293B?style=flat-square&logo=express&logoColor=white" alt="Express.js" title="Express.js" />
+      <img src="https://img.shields.io/badge/Multer-B45309?style=flat-square" alt="Multer" title="Multer" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Medical Service</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-1D4ED8?style=flat-square&logo=python&logoColor=white" alt="Python" title="Python" />
+      <img src="https://img.shields.io/badge/FastAPI-0F766E?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" title="FastAPI" />
+      <img src="https://img.shields.io/badge/Uvicorn-374151?style=flat-square" alt="Uvicorn" title="Uvicorn" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Language Models</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Groq_API-C2410C?style=flat-square" alt="Groq API" title="Groq API" />
+      <img src="https://img.shields.io/badge/Llama_3.1-1E293B?style=flat-square&logo=meta&logoColor=white" alt="Llama 3.1" title="Llama 3.1" />
+      <img src="https://img.shields.io/badge/Mixtral-6D28D9?style=flat-square" alt="Mixtral" title="Mixtral" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Speech & Audio</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/gTTS-2563EB?style=flat-square" alt="gTTS" title="gTTS" />
+      <img src="https://img.shields.io/badge/Kokoro_TTS-6D28D9?style=flat-square" alt="Kokoro TTS" title="Kokoro TTS" />
+      <img src="https://img.shields.io/badge/FFmpeg-166534?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg" title="FFmpeg" />
+      <img src="https://img.shields.io/badge/Rhubarb_Lip_Sync-BE185D?style=flat-square" alt="Rhubarb Lip Sync" title="Rhubarb Lip Sync" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Communication</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/REST_API-334155?style=flat-square" alt="REST API" title="REST API" />
+      <img src="https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white" alt="Axios" title="Axios" />
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>Configured Language Models</strong></summary>
+
+| Role | Model ID |
+| :--- | :--- |
+| **Primary LLM** | `llama-3.1-8b-instant` |
+| **Fallback LLM** | `mixtral-8x7b-32768` |
+
+<sub><em>Availability depends on Groq's current model catalogue and account access.</em></sub>
+
+</details>
+
+---
+
 ## Key Capabilities
 
 | Capability | Technical Implementation |
@@ -164,7 +221,7 @@ flowchart TD
 ```
 
 <details>
-<summary><strong>Step-by-step request lifecycle</strong></summary>
+<summary><strong>Explore step-by-step request lifecycle</strong></summary>
 
 1. The user submits a text prompt or uploads an image in the React interface.
 2. The Node.js Express backend validates and receives the request.
@@ -178,7 +235,8 @@ flowchart TD
 
 </details>
 
-### Multilingual Detection Strategy
+<details>
+<summary><strong>Explore multilingual detection strategy</strong></summary>
 
 | Language | Detection Approach |
 | :--- | :--- |
@@ -189,23 +247,7 @@ flowchart TD
 > [!NOTE]
 > Language identification is currently heuristic rather than powered by a dedicated classifier. Heavily mixed-language inputs may occasionally be misclassified.
 
----
-
-## Technology Stack
-
-| Layer | Technologies |
-| :--- | :--- |
-| **Frontend & 3D** | [https://img.shields.io/badge/React-1E293B?style=flat-square&logo=react&logoColor=61DAFB] [https://img.shields.io/badge/JavaScript-FACC15?style=flat-square&logo=javascript&logoColor=black] [https://img.shields.io/badge/Three.js-0F172A?style=flat-square&logo=threedotjs&logoColor=white] [https://img.shields.io/badge/React_Three_Fiber-1E293B?style=flat-square] |
-| **Backend Gateway** | [https://img.shields.io/badge/Node.js-15803D?style=flat-square&logo=nodedotjs&logoColor=white] [https://img.shields.io/badge/Express.js-1E293B?style=flat-square&logo=express&logoColor=white] [https://img.shields.io/badge/Multer-B45309?style=flat-square] |
-| **Medical Service** | [https://img.shields.io/badge/Python-1D4ED8?style=flat-square&logo=python&logoColor=white] [https://img.shields.io/badge/FastAPI-0F766E?style=flat-square&logo=fastapi&logoColor=white] [https://img.shields.io/badge/Uvicorn-374151?style=flat-square] |
-| **Language Models** | [https://img.shields.io/badge/Groq_API-C2410C?style=flat-square] [https://img.shields.io/badge/Llama_3.1-1E293B?style=flat-square] [https://img.shields.io/badge/Mixtral-6D28D9?style=flat-square] |
-| **Speech & Audio** | [https://img.shields.io/badge/gTTS-2563EB?style=flat-square] [https://img.shields.io/badge/Kokoro_TTS-6D28D9?style=flat-square] [https://img.shields.io/badge/FFmpeg-166534?style=flat-square&logo=ffmpeg&logoColor=white] [https://img.shields.io/badge/Rhubarb_Lip_Sync-BE185D?style=flat-square] |
-| **Communication** | [https://img.shields.io/badge/REST_API-334155?style=flat-square] [https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white] |
-
-**Configured Language Models** *(availability depends on Groq's current model catalogue and account access)*:
-
-- **Primary:** `llama-3.1-8b-instant`
-- **Fallback:** `mixtral-8x7b-32768`
+</details>
 
 ---
 
@@ -220,9 +262,7 @@ flowchart TD
 | `POST` | `/api/medical/chat` | Direct proxy endpoint to the Python FastAPI medical service |
 
 <details>
-<summary><strong>View example <code>POST /chat</code> request and response</strong></summary>
-
-**Request**
+<summary><strong>Inspect example <code>POST /chat</code> request</strong></summary>
 
 ```json
 {
@@ -231,7 +271,10 @@ flowchart TD
 }
 ```
 
-**Response (illustrative fields)**
+</details>
+
+<details>
+<summary><strong>Inspect example <code>POST /chat</code> response payload</strong></summary>
 
 ```json
 {
@@ -246,6 +289,8 @@ flowchart TD
 }
 ```
 
+<sub><em>Illustrative representation of response fields, not a guaranteed complete payload.</em></sub>
+
 </details>
 
 ---
@@ -256,22 +301,28 @@ All benchmarks were collected locally on a **Windows 11 development environment*
 
 | Test Suite | Requests | Success Rate | Avg. Time | Status |
 | :--- | :---: | :---: | :---: | :--- |
-| **Python Response Generation** | 4 | **100%** | `2.37s` | ✅ Passed |
-| **Sequential End-to-End Pipeline** | 5 | **100%** | `36.61s` | ✅ Passed |
-| **30-Request Stability Test** | 30 | **70%** | `15.49s`* | ⚠️ Needs Improvement |
+| **Python Response Generation** | 4 | **100%** | `2.37s` | Passed |
+| **Sequential End-to-End Pipeline** | 5 | **100%** | `36.61s` | Passed |
+| **30-Request Stability Test** | 30 | **70%** | `15.49s`* | Needs Improvement |
 
 <sub>*Average latency computed over successful requests only (21/30).</sub>
 
 <details>
-<summary><strong>Expand detailed benchmark breakdowns</strong></summary>
+<summary><strong>1. Python Response Generation (LLM / Medical Service Only)</strong></summary>
 
-#### 1. Python Response Generation (LLM / Medical Service Only)
-- **Total requests:** 4
-- **Average latency:** `2.37s` (Min: `1.77s`, Max: `2.81s`)
+| Metric | Result |
+| :--- | :---: |
+| Total requests | 4 |
+| Average response time | `2.37s` |
+| Minimum response time | `1.77s` |
+| Maximum response time | `2.81s` |
 
-#### 2. Sequential End-to-End Pipeline (Text + Audio + Lip-Sync)
-- **Total messages generated:** 29 (`29/29` audio outputs, `29/29` lip-sync timelines)
-- **Average completion time:** `36.61s` (Min: `30.31s`, Max: `45.71s`)
+</details>
+
+<details>
+<summary><strong>2. Sequential End-to-End Pipeline (Text + Audio + Lip-Sync)</strong></summary>
+
+Total messages generated: **29** (`29/29` audio outputs, `29/29` lip-sync timelines) · Avg: **`36.61s`** (Min: `30.31s`, Max: `45.71s`).
 
 | Request | Status | Messages | Audio | Lip-Sync | Time |
 | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -281,16 +332,29 @@ All benchmarks were collected locally on a **Windows 11 development environment*
 | 4 | PASS | 5 | 5 | 5 | `31.69s` |
 | 5 | PASS | 6 | 6 | 6 | `30.31s` |
 
-#### 3. 30-Request Stability Test
-- **Succeeded / Failed:** `21` passed / `9` failed (`70%` success rate)
-- **Latency (successful only):** Avg `15.49s` · p50 `10.60s` · p95 `36.26s`
-- **Finding:** The backend became unreachable after the initial burst of successful requests, pointing to the need for stricter request lifecycle management, subprocess cleanup, and worker queuing.
+</details>
+
+<details>
+<summary><strong>3. 30-Request Stability Test</strong></summary>
+
+| Metric | Result |
+| :--- | :---: |
+| Total requests | 30 |
+| Successful / Failed | `21` / `9` (`70%`) |
+| Average time (successful only) | `15.49s` |
+| Median latency (p50) | `10.60s` |
+| Observed p95 latency | `36.26s` |
+
+**Finding:** The backend became unreachable after the initial burst of successful requests, pointing to the need for stricter request lifecycle management, subprocess cleanup, and worker queuing.
 
 </details>
 
 ---
 
 ## Project Structure
+
+<details open>
+<summary><strong>Toggle repository tree</strong></summary>
 
 ```text
 AORA/
@@ -312,6 +376,8 @@ AORA/
 └── README.md
 ```
 
+</details>
+
 ---
 
 ## Quick Start
@@ -325,14 +391,18 @@ AORA/
 - **Git**
 - **Groq API key**
 
-### 1. Clone the repository
+<details open>
+<summary><strong>Step 1 — Clone the repository</strong></summary>
 
 ```bash
 git clone [https://github.com/Yogesh-w7/AORA.git](https://github.com/Yogesh-w7/AORA.git)
 cd AORA
 ```
 
-### 2. Start the frontend
+</details>
+
+<details>
+<summary><strong>Step 2 — Start the frontend</strong></summary>
 
 ```bash
 cd frontend
@@ -340,7 +410,10 @@ npm install
 npm run dev
 ```
 
-### 3. Configure and start the Node.js backend
+</details>
+
+<details>
+<summary><strong>Step 3 — Configure and start the Node.js backend</strong></summary>
 
 Open a new terminal:
 
@@ -371,7 +444,10 @@ Start the server:
 node index.js
 ```
 
-### 4. Start the Python medical service
+</details>
+
+<details>
+<summary><strong>Step 4 — Start the Python medical service</strong></summary>
 
 Open another terminal:
 
@@ -381,13 +457,25 @@ pip install -r requirements.txt
 python -m uvicorn medical_api:app --host 127.0.0.1 --port 8001
 ```
 
-### 5. Start Kokoro TTS *(optional fallback)*
+</details>
 
-If using Kokoro as the secondary TTS provider, run its Python service separately so it listens on `http://127.0.0.1:5002/tts`.
+<details>
+<summary><strong>Step 5 — Start Kokoro TTS (optional fallback)</strong></summary>
 
-### 6. Verify service health
+If using Kokoro as the secondary TTS provider, run its Python service separately so it listens on:
 
-Visit `http://localhost:3000/health` to confirm backend status, connected services, and audio tool availability.
+```text
+[http://127.0.0.1:5002/tts](http://127.0.0.1:5002/tts)
+```
+
+</details>
+
+<details>
+<summary><strong>Step 6 — Verify service health</strong></summary>
+
+Open `http://localhost:3000/health` in your browser to confirm backend status, connected services, and audio tool availability.
+
+</details>
 
 <details>
 <summary><strong>Full Environment Variable Reference</strong></summary>
@@ -437,6 +525,8 @@ Visit `http://localhost:3000/health` to confirm backend status, connected servic
 - Image analysis depends on the connected Python medical service being online.
 - Not yet deployed as a public production service or validated for concurrent traffic.
 - AI-generated healthcare responses are educational only and **not clinically validated**.
+
+<p align="right"><sub><a href="#aura--ai-healthcare-assistant-with-interactive-3d-avatar">Back to top ↑</a></sub></p>
 
 ---
 
