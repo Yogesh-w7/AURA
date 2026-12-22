@@ -1,216 +1,313 @@
-<div align="center">
+&#x20;\<div align="center">
 
-  <a href="https://github.com/Yogesh-w7/AORA">
-    <img src="https://res.cloudinary.com/dyelgucps/image/upload/w_440,f_auto,q_auto/v1797928981/Gemini_Generated_Image_ywq3na.png" alt="AURA Logo" width="210" />
-  </a>
+\<a href="[https://github.com/Yogesh-w7/AORA](https://github.com/Yogesh-w7/AORA)">   \<img src="[https://res.cloudinary.com/dyelgucps/image/upload/w_440,f_auto,q_auto/v1797928981/Gemini_Generated_Image_ywq3na.png](https://res.cloudinary.com/dyelgucps/image/upload/w_440,f_auto,q_auto/v1797928981/Gemini_Generated_Image_ywq3na.png)" alt="AURA Logo" width="190" /> \</a>
 
-  <h1>AURA — AI Healthcare Assistant with Interactive 3D Avatar</h1>
+# AURA
 
-  <p>
-    <strong>Conversational AI  ·  Multilingual Speech  ·  Phoneme-Based Lip-Sync  ·  Interactive 3D Avatar</strong>
-  </p>
+### AI Healthcare Assistant with Interactive 3D Avatar
 
-  <p>
-    <a href="https://res.cloudinary.com/dyelgucps/video/upload/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4">
-      <img src="https://img.shields.io/badge/REAL_DEMO-Application_Recording-0284C7?style=for-the-badge" alt="Watch Real Application Recording" />
-    </a>
-    <a href="https://res.cloudinary.com/dyelgucps/video/upload/v1797928440/aura_fja96a.mp4">
-      <img src="https://img.shields.io/badge/SHOWCASE-Product_Presentation-6D28D9?style=for-the-badge" alt="Watch Product Presentation" />
-    </a>
-    <a href="#quick-start">
-      <img src="https://img.shields.io/badge/SETUP-Local_Installation-059669?style=for-the-badge" alt="Local Installation" />
-    </a>
-  </p>
+**Making healthcare education more conversational, accessible and interactive.**
 
-  <p>
-    <img src="https://img.shields.io/github/repo-size/Yogesh-w7/AORA?style=flat-square&color=1E293B" alt="Repository Size" />
-    <img src="https://img.shields.io/github/last-commit/Yogesh-w7/AORA?style=flat-square&color=0284C7" alt="Last Commit" />
-    <img src="https://img.shields.io/badge/Languages-English_%7C_Hindi_%7C_Hinglish-D97706?style=flat-square" alt="Languages" />
-    <img src="https://img.shields.io/badge/Emergency_Awareness-India_112-DC2626?style=flat-square" alt="Emergency Awareness India 112" />
-  </p>
+\<p>
+&#x20; \<strong>Conversational AI\</strong> \&nbsp;•\&nbsp;
+&#x20; \<strong>Multilingual Voice\</strong> \&nbsp;•\&nbsp;
+&#x20; \<strong>Phoneme-Based Lip-Sync\</strong> \&nbsp;•\&nbsp;
+&#x20; \<strong>3D Interaction\</strong>
+\</p>
 
-  <p>
-    <a href="#overview">Overview</a>  • 
-    <a href="#video-demonstrations">Demos</a>  • 
-    <a href="#technology-stack">Tech Stack</a>  • 
-    <a href="#key-capabilities">Capabilities</a>  • 
-    <a href="#system-architecture">Architecture</a>  • 
-    <a href="#api-reference">API</a>  • 
-    <a href="#performance-benchmarks">Benchmarks</a>  • 
-    <a href="#quick-start">Quick Start</a>
-  </p>
+\<p>
+&#x20; \<a href="[https://res.cloudinary.com/dyelgucps/video/upload/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4](https://res.cloudinary.com/dyelgucps/video/upload/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4)">
+&#x20;   \<img src="[https://img.shields.io/badge/▶\_REAL_APPLICATION-0284C7?style=for-the-badge](https://img.shields.io/badge/▶_REAL_APPLICATION-0284C7?style=for-the-badge)" alt="Real Application Demo" />
+&#x20; \</a>
+&#x20; \<a href="[https://res.cloudinary.com/dyelgucps/video/upload/v1797928440/aura_fja96a.mp4](https://res.cloudinary.com/dyelgucps/video/upload/v1797928440/aura_fja96a.mp4)">
+&#x20;   \<img src="[https://img.shields.io/badge/✦\_PRODUCT_SHOWCASE-6D28D9?style=for-the-badge](https://img.shields.io/badge/✦_PRODUCT_SHOWCASE-6D28D9?style=for-the-badge)" alt="Product Showcase" />
+&#x20; \</a>
+&#x20; \<a href="#-getting-started">
+&#x20;   \<img src="[https://img.shields.io/badge/LOCAL_SETUP-059669?style=for-the-badge](https://img.shields.io/badge/LOCAL_SETUP-059669?style=for-the-badge)" alt="Setup" />
+&#x20; \</a>
+\</p>
 
-  <br />
+\<p>
+&#x20; \<img src="[https://img.shields.io/github/repo-size/Yogesh-w7/AORA?style=flat-square&color=334155](https://img.shields.io/github/repo-size/Yogesh-w7/AORA?style=flat-square\&color=334155)" />
+&#x20; \<img src="[https://img.shields.io/github/last-commit/Yogesh-w7/AORA?style=flat-square&color=0284C7](https://img.shields.io/github/last-commit/Yogesh-w7/AORA?style=flat-square\&color=0284C7)" />
+&#x20; \<img src="[https://img.shields.io/badge/English-Hindi-Hinglish-D97706?style=flat-square](https://img.shields.io/badge/English-Hindi-Hinglish-D97706?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Healthcare_Education-Experimental-0F766E?style=flat-square](https://img.shields.io/badge/Healthcare_Education-Experimental-0F766E?style=flat-square)" />
+\</p>
 
-  <a href="https://res.cloudinary.com/dyelgucps/image/upload/v1797849234/Screenshot_2026-03-22_101419_j56n2s.png" title="Click to view full-resolution screenshot">
-    <img src="https://res.cloudinary.com/dyelgucps/image/upload/w_900,f_auto,q_auto/v1797849234/Screenshot_2026-03-22_101419_j56n2s.png" alt="AURA Interactive 3D Interface" width="68%" />
-  </a>
+\<br/>
 
-  <br />
-  <sub><em>AURA — Interactive 3D healthcare interface featuring conversational AI, multilingual interaction, and synchronized avatar speech animation. (Click image for full resolution.)</em></sub>
+\<a href="[https://res.cloudinary.com/dyelgucps/image/upload/v1797849234/Screenshot_2026-03-22_101419_j56n2s.png](https://res.cloudinary.com/dyelgucps/image/upload/v1797849234/Screenshot_2026-03-22_101419_j56n2s.png)">   \<img src="[https://res.cloudinary.com/dyelgucps/image/upload/w_1100,f_auto,q_auto/v1797849234/Screenshot_2026-03-22_101419_j56n2s.png](https://res.cloudinary.com/dyelgucps/image/upload/w_1100,f_auto,q_auto/v1797849234/Screenshot_2026-03-22_101419_j56n2s.png)" alt="AURA Application Interface" width="94%" /> \</a>
 
-</div>
+\<p>\<sub>\<b>THE AURA EXPERIENCE\</b> — Interactive 3D avatar, AI-powered conversations and synchronized speech animation.\</sub>\</p>
+
+\</div>
 
 ---
 
-## Overview
+## ✦ Table of Contents
 
-**AURA** is a full-stack AI healthcare education assistant that pairs conversational AI and medical query routing with multilingual text-to-speech and an interactive 3D avatar.
-
-Instead of returning plain chat bubbles, AURA speaks its responses through a 3D character powered by synchronized phoneme lip-sync cues. Users can converse in **English**, **Hindi**, and **Hinglish**, while the backend coordinates LLM inference, audio synthesis, and mouth-cue timeline generation:
-
-- **Frontend:** React, Three.js, and React Three Fiber for the interactive 3D avatar interface.
-- **API Gateway:** Node.js and Express for request routing, multipart image uploads, and speech orchestration.
-- **Medical Service:** Dedicated Python FastAPI microservice for medical-mode queries.
-- **Speech & Animation Pipeline:** `gTTS` (primary) + `Kokoro` (fallback) → `FFmpeg` audio processing → `Rhubarb Lip Sync` JSON mouth cues.
-
-> [!WARNING]
-> **Medical Disclaimer:** AURA is an experimental healthcare education project. It is **not clinically validated** and must not replace professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns. For emergencies in India, call **112**.
-
----
-
-## Video Demonstrations
-
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://res.cloudinary.com/dyelgucps/video/upload/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4">
-        <img src="https://res.cloudinary.com/dyelgucps/video/upload/so_2,w_600,f_jpg,q_auto/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4" alt="AURA Real Application Recording" width="100%" />
-      </a>
-      <br /><br />
-      <strong>Real Application Screen Recording</strong>
-      <br />
-      <sub>Live application interface, 3D avatar interaction, and conversational workflow.</sub>
-      <br /><br />
-      <a href="https://res.cloudinary.com/dyelgucps/video/upload/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4">
-        <img src="https://img.shields.io/badge/WATCH-Real_Application-0284C7?style=flat-square" alt="Watch Real Application" />
-      </a>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://res.cloudinary.com/dyelgucps/video/upload/v1797928440/aura_fja96a.mp4">
-        <img src="https://res.cloudinary.com/dyelgucps/video/upload/so_2,w_600,f_jpg,q_auto/v1797928440/aura_fja96a.mp4" alt="AURA Product Presentation" width="100%" />
-      </a>
-      <br /><br />
-      <strong>AI-Generated Product Presentation</strong>
-      <br />
-      <sub>Concept showcase highlighting AURA's design and core capabilities.</sub>
-      <br /><br />
-      <a href="https://res.cloudinary.com/dyelgucps/video/upload/v1797928440/aura_fja96a.mp4">
-        <img src="https://img.shields.io/badge/WATCH-Product_Showcase-6D28D9?style=flat-square" alt="Watch Product Showcase" />
-      </a>
-    </td>
-  </tr>
-</table>
+- [Overview](#-overview)
+- [Demonstrations](#-demonstrations)
+- [Core Features](#-core-features)
+- [Technology Stack](#-technology-stack)
+- [System Architecture](#-system-architecture)
+- [Speech & Avatar Pipeline](#-speech--avatar-pipeline)
+- [API Reference](#-api-reference)
+- [Performance Benchmarks](#-performance-benchmarks)
+- [Project Structure](#-project-structure)
+- [Getting Started](#-getting-started)
+- [Limitations & Future Scope](#-limitations--future-scope)
+- [Medical Disclaimer](#-medical-disclaimer)
 
 ---
 
-## Technology Stack
+## ✦ Overview
 
-<table>
-  <tr>
-    <td width="22%"><strong>Frontend & 3D</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/React-1E293B?style=flat-square&logo=react&logoColor=61DAFB" alt="React" title="React" />
-      <img src="https://img.shields.io/badge/JavaScript-FACC15?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" title="JavaScript" />
-      <img src="https://img.shields.io/badge/Three.js-0F172A?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" title="Three.js" />
-      <img src="https://img.shields.io/badge/React_Three_Fiber-1E293B?style=flat-square&logo=react&logoColor=white" alt="React Three Fiber" title="React Three Fiber" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Backend Gateway</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Node.js-15803D?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" title="Node.js" />
-      <img src="https://img.shields.io/badge/Express.js-1E293B?style=flat-square&logo=express&logoColor=white" alt="Express.js" title="Express.js" />
-      <img src="https://img.shields.io/badge/Multer-B45309?style=flat-square" alt="Multer" title="Multer" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Medical Service</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Python-1D4ED8?style=flat-square&logo=python&logoColor=white" alt="Python" title="Python" />
-      <img src="https://img.shields.io/badge/FastAPI-0F766E?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" title="FastAPI" />
-      <img src="https://img.shields.io/badge/Uvicorn-374151?style=flat-square" alt="Uvicorn" title="Uvicorn" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Language Models</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Groq_API-C2410C?style=flat-square" alt="Groq API" title="Groq API" />
-      <img src="https://img.shields.io/badge/Llama_3.1-1E293B?style=flat-square&logo=meta&logoColor=white" alt="Llama 3.1" title="Llama 3.1" />
-      <img src="https://img.shields.io/badge/Mixtral-6D28D9?style=flat-square" alt="Mixtral" title="Mixtral" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Speech & Audio</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/gTTS-2563EB?style=flat-square" alt="gTTS" title="gTTS" />
-      <img src="https://img.shields.io/badge/Kokoro_TTS-6D28D9?style=flat-square" alt="Kokoro TTS" title="Kokoro TTS" />
-      <img src="https://img.shields.io/badge/FFmpeg-166534?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg" title="FFmpeg" />
-      <img src="https://img.shields.io/badge/Rhubarb_Lip_Sync-BE185D?style=flat-square" alt="Rhubarb Lip Sync" title="Rhubarb Lip Sync" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Communication</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/REST_API-334155?style=flat-square" alt="REST API" title="REST API" />
-      <img src="https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white" alt="Axios" title="Axios" />
-    </td>
-  </tr>
-</table>
+**AURA (AI Healthcare Assistant)** is a full-stack conversational application that explores how artificial intelligence, speech technologies and interactive 3D interfaces can make healthcare education more accessible.
 
-<details>
-<summary><strong>Configured Language Models</strong></summary>
+Unlike conventional text-based chatbots, AURA presents AI-generated responses through an interactive 3D avatar that speaks using synthesized audio and synchronized mouth animations.
 
-| Role | Model ID |
-| :--- | :--- |
-| **Primary LLM** | `llama-3.1-8b-instant` |
-| **Fallback LLM** | `mixtral-8x7b-32768` |
+The application combines three major systems:
 
-<sub><em>Availability depends on Groq's current model catalogue and account access.</em></sub>
+| Layer                           | Responsibility                                                                                          |
+| :------------------------------ | :------------------------------------------------------------------------------------------------------ |
+| **Conversational Intelligence** | Processes general and healthcare-related queries using language models and a dedicated medical service. |
+| **Speech Generation**           | Converts generated responses into multilingual audio using gTTS and Kokoro fallback.                    |
+| **Interactive Visualization**   | Displays the conversation through a Three.js avatar with phoneme-based lip synchronization.             |
 
-</details>
+### How AURA works
+
+1. A user submits a conversational query or medical-related image.
+2. The Node.js backend routes the request to the appropriate AI service.
+3. The response is processed and divided into avatar-compatible messages.
+4. A text-to-speech engine generates corresponding audio.
+5. FFmpeg prepares the audio for playback.
+6. Rhubarb Lip Sync generates timed mouth-cue data.
+7. The React frontend plays the audio and animates the 3D avatar.
+
+### Supported languages
+
+- 🇬🇧 English
+- 🇮🇳 Hindi
+- 💬 Hinglish
+
+> [!IMPORTANT]
+> AURA is an experimental healthcare education application, not a clinically validated medical system. It does not replace professional diagnosis or treatment.
 
 ---
 
-## Key Capabilities
+## ✦ Demonstrations
 
-| Capability | Technical Implementation |
-| :--- | :--- |
-| **Conversational AI** | Groq-hosted language models for general conversation and healthcare education. |
-| **Dual-Mode Query Routing** | Routes general queries to Groq via Node.js and medical-mode requests to Python FastAPI. |
-| **Interactive 3D Avatar** | Real-time 3D character rendered with Three.js and React Three Fiber. |
-| **Multilingual Support** | English, Hindi, and Hinglish via rule-based script and keyword heuristics. |
-| **Text-to-Speech (TTS)** | `gTTS` as primary speech generator with `Kokoro` configured as fallback. |
-| **Phoneme-Based Lip-Sync** | `Rhubarb Lip Sync` generates timed JSON mouth cues (`A–H`, `X`) from speech audio. |
-| **Audio Processing** | `FFmpeg` handles WAV/MP3 conversion, normalization, chunk processing, and merging. |
-| **Medical Image Upload** | `multipart/form-data` uploads up to **5 MB** via Multer, forwarded to FastAPI. |
-| **Safety Guardrails** | Prompt instructions avoid definitive diagnoses, unsupported claims, and personalized dosages. |
-| **Emergency Awareness** | Built-in emergency-response guidance referencing India's emergency helpline (**112**). |
+Two demonstrations are available: an actual application recording and a separate AI-generated product presentation.
+
+\<table>
+\<tr>
+\<td width="50%" align="center">
+
+### Real Application Demo
+
+\<a href="[https://res.cloudinary.com/dyelgucps/video/upload/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4](https://res.cloudinary.com/dyelgucps/video/upload/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4)">
+\<img src="[https://res.cloudinary.com/dyelgucps/video/upload/so_2,w_600,f_jpg,q_auto/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4](https://res.cloudinary.com/dyelgucps/video/upload/so_2,w_600,f_jpg,q_auto/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4)" width="100%" alt="Actual AURA application recording"/>
+\</a>
+
+**Actual software demonstration**
+
+\<sub>Real interface, avatar interaction and application workflow.\</sub>
+
+\<br/>\<br/>
+
+\<a href="[https://res.cloudinary.com/dyelgucps/video/upload/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4](https://res.cloudinary.com/dyelgucps/video/upload/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4)">
+\<img src="[https://img.shields.io/badge/WATCH_REAL_DEMO-0284C7?style=for-the-badge](https://img.shields.io/badge/WATCH_REAL_DEMO-0284C7?style=for-the-badge)" />
+\</a>
+
+\</td>
+\<td width="50%" align="center">
+
+### Product Showcase
+
+\<a href="[https://res.cloudinary.com/dyelgucps/video/upload/v1797928440/aura_fja96a.mp4](https://res.cloudinary.com/dyelgucps/video/upload/v1797928440/aura_fja96a.mp4)">
+\<img src="[https://res.cloudinary.com/dyelgucps/video/upload/so_2,w_600,f_jpg,q_auto/v1797928440/aura_fja96a.mp4](https://res.cloudinary.com/dyelgucps/video/upload/so_2,w_600,f_jpg,q_auto/v1797928440/aura_fja96a.mp4)" width="100%" alt="AURA product showcase"/>
+\</a>
+
+**AI-generated concept presentation**
+
+\<sub>Visual presentation of the product concept and capabilities.\</sub>
+
+\<br/>\<br/>
+
+\<a href="[https://res.cloudinary.com/dyelgucps/video/upload/v1797928440/aura_fja96a.mp4](https://res.cloudinary.com/dyelgucps/video/upload/v1797928440/aura_fja96a.mp4)">
+\<img src="[https://img.shields.io/badge/WATCH_SHOWCASE-6D28D9?style=for-the-badge](https://img.shields.io/badge/WATCH_SHOWCASE-6D28D9?style=for-the-badge)" />
+\</a>
+
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## System Architecture
+## ✦ Core Features
 
-AURA decouples the 3D frontend, Node.js orchestration gateway, Python medical microservice, and speech-to-animation pipeline into modular layers.
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+### \<img src="[https://img.shields.io/badge/01-AI-0284C7?style=flat-square](https://img.shields.io/badge/01-AI-0284C7?style=flat-square)"/> Conversational Intelligence
+
+- Groq-hosted LLM integration.
+- General and medical-mode routing.
+- Response formatting for avatar playback.
+- Primary and fallback model configuration.
+
+\</td>
+\<td width="50%" valign="top">
+
+### \<img src="[https://img.shields.io/badge/02-3D-7C3AED?style=flat-square](https://img.shields.io/badge/02-3D-7C3AED?style=flat-square)"/> Interactive 3D Avatar
+
+- Three.js rendering.
+- React Three Fiber integration.
+- Facial animation support.
+- Synchronized speaking animations.
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### \<img src="[https://img.shields.io/badge/03-VOICE-D97706?style=flat-square](https://img.shields.io/badge/03-VOICE-D97706?style=flat-square)"/> Multilingual Speech
+
+- English, Hindi and Hinglish workflows.
+- gTTS speech generation.
+- Kokoro fallback integration.
+- Rule-based language identification.
+
+\</td>
+\<td width="50%" valign="top">
+
+### \<img src="[https://img.shields.io/badge/04-LIP_SYNC-BE185D?style=flat-square](https://img.shields.io/badge/04-LIP_SYNC-BE185D?style=flat-square)"/> Phoneme-Based Animation
+
+- Rhubarb Lip Sync integration.
+- JSON-based mouth-cue generation.
+- Timed phoneme animation.
+- Audio and avatar synchronization.
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
+
+### \<img src="[https://img.shields.io/badge/05-MEDICAL-0F766E?style=flat-square](https://img.shields.io/badge/05-MEDICAL-0F766E?style=flat-square)"/> Medical Query Processing
+
+- Dedicated Python FastAPI service.
+- Medical-mode request routing.
+- Medical-related image upload support.
+- Healthcare education response handling.
+
+\</td>
+\<td width="50%" valign="top">
+
+### \<img src="[https://img.shields.io/badge/06-SAFETY-DC2626?style=flat-square](https://img.shields.io/badge/06-SAFETY-DC2626?style=flat-square)"/> Safety-Oriented Design
+
+- Non-diagnostic response instructions.
+- Avoidance of unsupported medical claims.
+- Restrictions on personalized medication dosages.
+- Emergency guidance referencing India's 112 helpline.
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## ✦ Technology Stack
+
+\<table>
+\<tr>
+\<td width="24%">\<b>Frontend & 3D\</b>\</td>
+\<td>
+\<img src="[https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)"/>
+\<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)"/>
+\<img src="[https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs](https://img.shields.io/badge/Three.js-000000?style=flat-square\&logo=threedotjs)"/>
+\<img src="[https://img.shields.io/badge/React_Three_Fiber-20232A?style=flat-square](https://img.shields.io/badge/React_Three_Fiber-20232A?style=flat-square)"/>
+\</td>
+\</tr>
+\<tr>
+\<td>\<b>Backend\</b>\</td>
+\<td>
+\<img src="[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express](https://img.shields.io/badge/Express.js-000000?style=flat-square\&logo=express)"/>
+\<img src="[https://img.shields.io/badge/Multer-CA8A04?style=flat-square](https://img.shields.io/badge/Multer-CA8A04?style=flat-square)"/>
+\</td>
+\</tr>
+\<tr>
+\<td>\<b>Medical Service\</b>\</td>
+\<td>
+\<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-009688?style=flat-square\&logo=fastapi\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Uvicorn-374151?style=flat-square](https://img.shields.io/badge/Uvicorn-374151?style=flat-square)"/>
+\</td>
+\</tr>
+\<tr>
+\<td>\<b>Language Models\</b>\</td>
+\<td>
+\<img src="[https://img.shields.io/badge/Groq_API-F55036?style=flat-square](https://img.shields.io/badge/Groq_API-F55036?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/Llama_3.1-0467DF?style=flat-square](https://img.shields.io/badge/Llama_3.1-0467DF?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/Mixtral-6D28D9?style=flat-square](https://img.shields.io/badge/Mixtral-6D28D9?style=flat-square)"/>
+\</td>
+\</tr>
+\<tr>
+\<td>\<b>Speech & Audio\</b>\</td>
+\<td>
+\<img src="[https://img.shields.io/badge/gTTS-2563EB?style=flat-square](https://img.shields.io/badge/gTTS-2563EB?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/Kokoro_TTS-7C3AED?style=flat-square](https://img.shields.io/badge/Kokoro_TTS-7C3AED?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square\&logo=ffmpeg)"/>
+\<img src="[https://img.shields.io/badge/Rhubarb_Lip_Sync-BE185D?style=flat-square](https://img.shields.io/badge/Rhubarb_Lip_Sync-BE185D?style=flat-square)"/>
+\</td>
+\</tr>
+\<tr>
+\<td>\<b>Communication\</b>\</td>
+\<td>
+\<img src="[https://img.shields.io/badge/REST_API-334155?style=flat-square](https://img.shields.io/badge/REST_API-334155?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios](https://img.shields.io/badge/Axios-5A29E4?style=flat-square\&logo=axios)"/>
+\</td>
+\</tr>
+\</table>
+
+\<details>
+\<summary>\<b>Configured LLM Models\</b>\</summary>
+
+| Role     | Model                  |
+| :------- | :--------------------- |
+| Primary  | `llama-3.1-8b-instant` |
+| Fallback | `mixtral-8x7b-32768`   |
+
+\<sub>These are configured model identifiers in the backend source. Availability depends on the provider's current model catalogue and account access.\</sub>
+
+\</details>
+
+---
+
+## ✦ System Architecture
+
+AURA follows a modular architecture that separates frontend rendering, conversational processing, medical request handling and audio generation.
 
 ```mermaid
 flowchart TD
-    A["User (Text / Image)"] --> B["React Frontend"]
-    B --> C["Interactive 3D Avatar"]
-    B --> D["Node.js / Express Backend"]
+    A["User Input<br/>Text / Image"] --> B["React Frontend"]
+    B --> C["Three.js / React Three Fiber"]
+    B --> D["Node.js Express Backend"]
 
-    D -->|General Mode| E["Groq LLM API"]
-    D -->|Medical Mode| F["Python FastAPI Service"]
+    D -->|"General Chat"| E["Groq LLM API"]
+    D -->|"Medical Mode"| F["Python FastAPI Service"]
+
     F --> G["Medical Response Processing"]
-
     E --> H["Response Formatting"]
     G --> H
 
-    H --> I["TTS Pipeline"]
-    I --> J["gTTS (Primary)"]
-    I -.->|Fallback| K["Kokoro TTS"]
+    H --> I["Text-to-Speech"]
+    I --> J["gTTS Primary"]
+    I -.-> K["Kokoro Fallback"]
 
-    J --> L["FFmpeg Audio Processing"]
+    J --> L["FFmpeg Processing"]
     K --> L
 
     L --> M["Rhubarb Lip Sync"]
@@ -220,49 +317,79 @@ flowchart TD
     B --> C
 ```
 
-<details>
-<summary><strong>Explore step-by-step request lifecycle</strong></summary>
+### Request Lifecycle
 
-1. The user submits a text prompt or uploads an image in the React interface.
-2. The Node.js Express backend validates and receives the request.
-3. General queries call the Groq API directly; medical-mode queries proxy to the Python FastAPI service.
-4. The returned response is segmented into avatar-compatible message blocks.
-5. `gTTS` synthesizes speech audio (falling back to `Kokoro` on failure).
-6. `FFmpeg` converts, normalizes, and merges audio chunks.
-7. `Rhubarb Lip Sync` inspects the audio and produces JSON mouth-cue timelines (`A–H`, `X`).
-8. The backend responds with text, base64 audio, facial expressions, animations, and lip-sync cues.
-9. The frontend plays the audio and animates the 3D avatar in sync.
+| Step | Process                                                      |
+| :--: | :----------------------------------------------------------- |
+|  01  | User submits a query or medical-related image.               |
+|  02  | Express backend receives and routes the request.             |
+|  03  | Groq or FastAPI processes the request according to its mode. |
+|  04  | The response is formatted into avatar-compatible messages.   |
+|  05  | gTTS generates speech, with Kokoro configured as fallback.   |
+|  06  | FFmpeg prepares the generated audio.                         |
+|  07  | Rhubarb generates timed mouth-cue JSON.                      |
+|  08  | Frontend receives the response and animates the avatar.      |
 
-</details>
+\<details>
+\<summary>\<b>Multilingual Detection Details\</b>\</summary>
 
-<details>
-<summary><strong>Explore multilingual detection strategy</strong></summary>
+| Language | Detection Method                         |
+| :------- | :--------------------------------------- |
+| English  | Baseline language rules                  |
+| Hindi    | Devanagari Unicode character detection   |
+| Hinglish | Predefined romanized Hindi word matching |
 
-| Language | Detection Approach |
-| :--- | :--- |
-| **English** | Latin-script text and baseline language rules |
-| **Hindi** | Devanagari Unicode character detection |
-| **Hinglish** | Rule-based matching of common romanized Hindi terms |
+**Important:** Language detection is heuristic-based, not powered by a dedicated language-classification model.
 
-> [!NOTE]
-> Language identification is currently heuristic rather than powered by a dedicated classifier. Heavily mixed-language inputs may occasionally be misclassified.
-
-</details>
+\</details>
 
 ---
 
-## API Reference
+## ✦ Speech & Avatar Pipeline
 
-| Method | Endpoint | Description |
-| :--- | :--- | :--- |
-| `GET` | `/` | Backend status check |
-| `GET` | `/health` | Health and dependency availability check for backend, medical API, and audio tools |
-| `GET` | `/voices` | Returns configured voice options when available |
-| `POST` | `/chat` | Primary conversational endpoint (JSON or `multipart/form-data` image upload up to 5 MB) |
-| `POST` | `/api/medical/chat` | Direct proxy endpoint to the Python FastAPI medical service |
+One of AURA's central engineering components is the integration of speech synthesis with automated facial animation.
 
-<details>
-<summary><strong>Inspect example <code>POST /chat</code> request</strong></summary>
+```mermaid
+flowchart LR
+    A["Generated Text"] --> B["Language Detection"]
+    B --> C["gTTS"]
+    C -.->|"Fallback"| D["Kokoro"]
+    C --> E["FFmpeg"]
+    D --> E
+    E --> F["Rhubarb Lip Sync"]
+    F --> G["Mouth-Cue JSON"]
+    E --> H["Audio Output"]
+    G --> I["3D Avatar"]
+    H --> I
+```
+
+| Component          | Responsibility                                                |
+| :----------------- | :------------------------------------------------------------ |
+| Language Detection | Identifies English, Hindi and Hinglish using heuristic rules. |
+| gTTS               | Primary text-to-speech provider.                              |
+| Kokoro             | Configured secondary TTS provider.                            |
+| FFmpeg             | Audio conversion, preparation and processing.                 |
+| Rhubarb            | Generates timed mouth-cue data from audio.                    |
+| Three.js           | Renders the animated 3D character.                            |
+
+---
+
+## ✦ API Reference
+
+The Node.js Express backend exposes the following endpoints.
+
+| Method | Endpoint            | Description                                 |
+| :----- | :------------------ | :------------------------------------------ |
+| `GET`  | `/`                 | Backend status                              |
+| `GET`  | `/health`           | Backend and dependency health information   |
+| `GET`  | `/voices`           | Available voice information when configured |
+| `POST` | `/chat`             | Main conversational endpoint                |
+| `POST` | `/api/medical/chat` | Medical API proxy                           |
+
+\<details>
+\<summary>\<b>Example: Chat Request\</b>\</summary>
+
+**POST** `/chat`
 
 ```json
 {
@@ -271,10 +398,10 @@ flowchart TD
 }
 ```
 
-</details>
+\</details>
 
-<details>
-<summary><strong>Inspect example <code>POST /chat</code> response payload</strong></summary>
+\<details>
+\<summary>\<b>Example: Response Structure\</b>\</summary>
 
 ```json
 {
@@ -289,120 +416,149 @@ flowchart TD
 }
 ```
 
-<sub><em>Illustrative representation of response fields, not a guaranteed complete payload.</em></sub>
+\<sub>Illustrative response structure based on the documented response fields; exact payloads may vary by request.\</sub>
 
-</details>
+\</details>
 
----
+### Image Upload
 
-## Performance Benchmarks
-
-All benchmarks were collected locally on a **Windows 11 development environment**. These measurements reflect local development runs rather than production or concurrent-user capacity.
-
-| Test Suite | Requests | Success Rate | Avg. Time | Status |
-| :--- | :---: | :---: | :---: | :--- |
-| **Python Response Generation** | 4 | **100%** | `2.37s` | Passed |
-| **Sequential End-to-End Pipeline** | 5 | **100%** | `36.61s` | Passed |
-| **30-Request Stability Test** | 30 | **70%** | `15.49s`* | Needs Improvement |
-
-<sub>*Average latency computed over successful requests only (21/30).</sub>
-
-<details>
-<summary><strong>1. Python Response Generation (LLM / Medical Service Only)</strong></summary>
-
-| Metric | Result |
-| :--- | :---: |
-| Total requests | 4 |
-| Average response time | `2.37s` |
-| Minimum response time | `1.77s` |
-| Maximum response time | `2.81s` |
-
-</details>
-
-<details>
-<summary><strong>2. Sequential End-to-End Pipeline (Text + Audio + Lip-Sync)</strong></summary>
-
-Total messages generated: **29** (`29/29` audio outputs, `29/29` lip-sync timelines) · Avg: **`36.61s`** (Min: `30.31s`, Max: `45.71s`).
-
-| Request | Status | Messages | Audio | Lip-Sync | Time |
-| :---: | :---: | :---: | :---: | :---: | :---: |
-| 1 | PASS | 6 | 6 | 6 | `35.13s` |
-| 2 | PASS | 6 | 6 | 6 | `45.71s` |
-| 3 | PASS | 6 | 6 | 6 | `40.19s` |
-| 4 | PASS | 5 | 5 | 5 | `31.69s` |
-| 5 | PASS | 6 | 6 | 6 | `30.31s` |
-
-</details>
-
-<details>
-<summary><strong>3. 30-Request Stability Test</strong></summary>
-
-| Metric | Result |
-| :--- | :---: |
-| Total requests | 30 |
-| Successful / Failed | `21` / `9` (`70%`) |
-| Average time (successful only) | `15.49s` |
-| Median latency (p50) | `10.60s` |
-| Observed p95 latency | `36.26s` |
-
-**Finding:** The backend became unreachable after the initial burst of successful requests, pointing to the need for stricter request lifecycle management, subprocess cleanup, and worker queuing.
-
-</details>
+- Content type: `multipart/form-data`
+- Maximum configured image size: **5 MB**
+- Upload handling: Multer
+- Processing destination: Python FastAPI medical service
 
 ---
 
-## Project Structure
+## ✦ Performance Benchmarks
 
-<details open>
-<summary><strong>Toggle repository tree</strong></summary>
+AURA was evaluated through local backend testing on a **Windows 11 development environment**.
+
+The following results represent separate test scenarios, not production benchmarks.
+
+### Performance Summary
+
+| Test                       | Requests | Success Rate | Average Time |
+| :------------------------- | :------: | :----------: | :----------: |
+| Python Response Generation |     4    |     100%     |   **2.37s**  |
+| Sequential End-to-End      |     5    |     100%     |  **36.61s**  |
+| 30-Request Stability Test  |    30    |      70%     | **15.49s**\* |
+
+\<sub>\*Average calculated across successful requests only (21/30).\</sub>
+
+### 01. Python Response Generation
+
+\<details>
+\<summary>\<b>View detailed results\</b>\</summary>
+
+| Metric     | Result |
+| :--------- | -----: |
+| Requests   |      4 |
+| Successful |      4 |
+| Average    |  2.37s |
+| Minimum    |  1.77s |
+| Maximum    |  2.81s |
+
+\</details>
+
+### 02. End-to-End Pipeline
+
+\<details>
+\<summary>\<b>View detailed results\</b>\</summary>
+
+| Request | Messages | Audio | Lip-Sync |   Time |
+| :-----: | -------: | ----: | -------: | -----: |
+|    1    |        6 |     6 |        6 | 35.13s |
+|    2    |        6 |     6 |        6 | 45.71s |
+|    3    |        6 |     6 |        6 | 40.19s |
+|    4    |        5 |     5 |        5 | 31.69s |
+|    5    |        6 |     6 |        6 | 30.31s |
+
+**Results:**
+
+- Successful requests: 5/5
+- Total messages: 29
+- Audio generated: 29/29
+- Lip-sync generated: 29/29
+- Average request time: 36.61 seconds
+
+\</details>
+
+### 03. Thirty-Request Stability Test
+
+\<details>
+\<summary>\<b>View detailed results\</b>\</summary>
+
+| Metric                          | Result |
+| :------------------------------ | -----: |
+| Total Requests                  |     30 |
+| Successful                      |     21 |
+| Failed                          |      9 |
+| Success Rate                    |    70% |
+| Average Successful Request Time | 15.49s |
+| Median (p50)                    | 10.60s |
+| Observed p95                    | 36.26s |
+
+**Engineering observation:** The backend became unreachable during testing after initial successful requests. This highlights the need for improved request lifecycle management, resource cleanup and bounded processing queues.
+
+\</details>
+
+> [!NOTE]
+> These are local development measurements. They do not establish production scalability, concurrent-user capacity or guaranteed response times.
+
+---
+
+## ✦ Project Structure
 
 ```text
 AORA/
-├── frontend/               # React + Three.js interactive 3D avatar app
+│
+├── frontend/
 │   ├── public/
 │   ├── src/
 │   │   ├── assets/
 │   │   └── components/
 │   └── package.json
-├── backend/                # Node.js / Express gateway & speech pipeline
+│
+├── backend/
 │   ├── audios/
 │   ├── index.js
 │   └── package.json
-├── medical-backend/        # Python FastAPI medical microservice
+│
+├── medical-backend/
 │   ├── medical_api.py
 │   └── requirements.txt
-├── screenshots/            # Application UI screenshots
+│
+├── screenshots/
+│
 ├── .gitignore
 └── README.md
 ```
 
-</details>
+\<sub>Illustrative structure. Actual repository contents and filenames may differ.\</sub>
 
 ---
 
-## Quick Start
+## ✦ Getting Started
+
+AURA is currently configured as a local development application.
 
 ### Prerequisites
 
-- **Node.js & npm**
-- **Python**
-- **FFmpeg**
-- **Rhubarb Lip Sync**
-- **Git**
-- **Groq API key**
+- Node.js and npm
+- Python
+- FFmpeg
+- Rhubarb Lip Sync
+- Git
+- Groq API key
 
-<details open>
-<summary><strong>Step 1 — Clone the repository</strong></summary>
+### 1. Clone Repository
 
 ```bash
-git clone [https://github.com/Yogesh-w7/AORA.git](https://github.com/Yogesh-w7/AORA.git)
+git clone https://github.com/Yogesh-w7/AORA.git
 cd AORA
 ```
 
-</details>
-
-<details>
-<summary><strong>Step 2 — Start the frontend</strong></summary>
+### 2. Start Frontend
 
 ```bash
 cd frontend
@@ -410,145 +566,161 @@ npm install
 npm run dev
 ```
 
-</details>
+### 3. Configure Backend
 
-<details>
-<summary><strong>Step 3 — Configure and start the Node.js backend</strong></summary>
-
-Open a new terminal:
+Open another terminal:
 
 ```bash
 cd AORA/backend
 npm install
 ```
 
-Create `backend/.env`:
+Create a `.env` file inside `backend/`:
 
 ```env
 PORT=3000
+
 GROQ_API_KEY=your_groq_api_key
 
 PRIMARY_MODEL=llama-3.1-8b-instant
 FALLBACK_MODEL=mixtral-8x7b-32768
 
-MEDICAL_API_URL=[http://127.0.0.1:8001](http://127.0.0.1:8001)
-KOKORO_PY_URL=[http://127.0.0.1:5002/tts](http://127.0.0.1:5002/tts)
+MEDICAL_API_URL=http://127.0.0.1:8001
+
+KOKORO_PY_URL=http://127.0.0.1:5002/tts
 
 FFMPEG_PATH=ffmpeg
 RHUBARB_PATH=rhubarb
 ```
 
-Start the server:
+Start the backend:
 
 ```bash
 node index.js
 ```
 
-</details>
-
-<details>
-<summary><strong>Step 4 — Start the Python medical service</strong></summary>
+### 4. Start Medical Backend
 
 Open another terminal:
 
 ```bash
 cd AORA/medical-backend
 pip install -r requirements.txt
+```
+
+Start FastAPI:
+
+```bash
 python -m uvicorn medical_api:app --host 127.0.0.1 --port 8001
 ```
 
-</details>
+### 5. Optional Kokoro Service
 
-<details>
-<summary><strong>Step 5 — Start Kokoro TTS (optional fallback)</strong></summary>
-
-If using Kokoro as the secondary TTS provider, run its Python service separately so it listens on:
+If using Kokoro as the fallback provider, start its separate service at:
 
 ```text
-[http://127.0.0.1:5002/tts](http://127.0.0.1:5002/tts)
+http://127.0.0.1:5002/tts
 ```
 
-</details>
+### 6. Verify Backend
 
-<details>
-<summary><strong>Step 6 — Verify service health</strong></summary>
+Open:
 
-Open `http://localhost:3000/health` in your browser to confirm backend status, connected services, and audio tool availability.
+```text
+http://localhost:3000/health
+```
 
-</details>
+This endpoint reports backend and configured dependency health information.
 
-<details>
-<summary><strong>Full Environment Variable Reference</strong></summary>
+\<details>
+\<summary>\<b>Environment Variable Reference\</b>\</summary>
 
-| Variable | Purpose |
-| :--- | :--- |
-| `PORT` | Node.js backend port |
-| `GROQ_API_KEY` | Groq API authentication key |
-| `PRIMARY_MODEL` | Primary language model identifier |
-| `FALLBACK_MODEL` | Fallback language model identifier |
-| `MEDICAL_API_URL` | Python FastAPI medical service URL |
-| `MEDICAL_API_TIMEOUT` | Timeout for medical service requests |
-| `KOKORO_PY_URL` | Kokoro TTS service endpoint |
-| `KOKORO_TIMEOUT` | Timeout for Kokoro TTS requests |
-| `KOKORO_EN_VOICE` | Kokoro English voice selection |
-| `KOKORO_HI_VOICE` | Kokoro Hindi voice selection |
-| `FFMPEG_PATH` | Path to the `ffmpeg` executable |
-| `RHUBARB_PATH` | Path to the `rhubarb` executable |
-| `TTS_CONCURRENCY` | Max concurrent TTS jobs |
-| `KOKORO_CONCURRENCY` | Max concurrent Kokoro jobs |
+| Variable              | Description                   |
+| :-------------------- | :---------------------------- |
+| `PORT`                | Backend port                  |
+| `GROQ_API_KEY`        | Groq API authentication       |
+| `PRIMARY_MODEL`       | Primary LLM                   |
+| `FALLBACK_MODEL`      | Fallback LLM                  |
+| `MEDICAL_API_URL`     | FastAPI service URL           |
+| `MEDICAL_API_TIMEOUT` | Medical service timeout       |
+| `KOKORO_PY_URL`       | Kokoro service endpoint       |
+| `KOKORO_TIMEOUT`      | Kokoro timeout                |
+| `KOKORO_EN_VOICE`     | English voice configuration   |
+| `KOKORO_HI_VOICE`     | Hindi voice configuration     |
+| `FFMPEG_PATH`         | FFmpeg executable path        |
+| `RHUBARB_PATH`        | Rhubarb executable path       |
+| `TTS_CONCURRENCY`     | TTS processing concurrency    |
+| `KOKORO_CONCURRENCY`  | Kokoro processing concurrency |
 
-> [!CAUTION]
-> Never commit `.env` files, API keys, or credentials to version control.
+> Never commit `.env` files, API keys or credentials to GitHub.
 
-</details>
-
----
-
-## Engineering Roadmap
-
-- [ ] **Backend Stability:** Harden request lifecycle management, error handling, and subprocess cleanup.
-- [ ] **Latency Reduction:** Optimize TTS and Rhubarb lip-sync processing time per turn.
-- [ ] **Audio Streaming:** Stream sentence-level audio using SSE or WebSockets.
-- [ ] **Worker Queues:** Add bounded queues for audio and lip-sync subprocess execution.
-- [ ] **Language Classification:** Replace heuristic Hinglish detection with a lightweight ML classifier.
-- [ ] **Automated Testing:** Add API, integration, and regression test suites.
-- [ ] **Production Deployment:** Containerize and deploy frontend and backend microservices.
-- [ ] **Observability:** Introduce structured logging and service-level monitoring.
+\</details>
 
 ---
 
-## Known Limitations
+## ✦ Limitations & Future Scope
 
-- Backend stability under sustained load still needs optimization (see [30-Request Stability Test](#performance-benchmarks)).
-- Speech synthesis and lip-sync generation significantly add to end-to-end latency.
-- Rule-based Hinglish detection may misclassify complex code-switched input.
-- Image analysis depends on the connected Python medical service being online.
-- Not yet deployed as a public production service or validated for concurrent traffic.
-- AI-generated healthcare responses are educational only and **not clinically validated**.
+AURA demonstrates the integration of several AI and multimedia technologies, but there are areas that require further engineering.
 
-<p align="right"><sub><a href="#aura--ai-healthcare-assistant-with-interactive-3d-avatar">Back to top ↑</a></sub></p>
+### Current Limitations
+
+- Backend stability requires improvement under repeated requests.
+- Audio synthesis and lip-sync processing increase total response time.
+- Hinglish detection relies on predefined word matching.
+- Medical image processing depends on the connected FastAPI service.
+- Public production deployment and concurrent-user testing have not been completed.
+- Healthcare responses are not clinically validated.
+
+### Development Roadmap
+
+- [ ] Improve backend stability and request lifecycle management.
+- [ ] Introduce bounded worker queues for audio processing.
+- [ ] Optimize TTS and lip-sync generation latency.
+- [ ] Implement sentence-level audio streaming using SSE or WebSockets.
+- [ ] Upgrade heuristic language detection to an ML-based classifier.
+- [ ] Add automated API and integration tests.
+- [ ] Improve logging, error handling and monitoring.
+- [ ] Explore lightweight deployment options for individual services.
 
 ---
 
-<div align="center">
+## ✦ Medical Disclaimer
 
-  <h3>Author</h3>
+AURA is an experimental healthcare education project developed for learning and demonstration purposes.
 
-  <p>
-    <strong>Yogesh Waghmare</strong><br />
-    <sub>Computer Science Engineering Graduate  ·  AI & Full-Stack Development</sub>
-  </p>
+- It is not a medical device or clinically validated diagnostic system.
+- It does not replace a qualified healthcare professional.
+- AI-generated responses may be incomplete or inaccurate.
+- Do not use its responses as a substitute for professional diagnosis, prescriptions or treatment.
 
-  <p>
-    <a href="https://github.com/Yogesh-w7">
-      <img src="https://img.shields.io/badge/GitHub-Yogesh--w7-181717?style=for-the-badge&logo=github" alt="GitHub Profile" />
-    </a>
-    <a href="https://github.com/Yogesh-w7/AORA">
-      <img src="https://img.shields.io/badge/Repository-AORA-0284C7?style=for-the-badge&logo=github" alt="AORA Repository" />
-    </a>
-  </p>
+**For medical emergencies in India, contact emergency services at 112.**
 
-  <br />
-  <sub>Built to explore conversational AI, healthcare education, multilingual speech pipelines, and interactive 3D interfaces.</sub>
+---
 
-</div>
+\<div align="center">
+
+## Built with curiosity. Designed for interaction.
+
+**Yogesh Waghmare**
+
+\<sub>Computer Science Engineering Graduate · AI & Full-Stack Development\</sub>
+
+\<br/>
+
+\<a href="[https://github.com/Yogesh-w7](https://github.com/Yogesh-w7)">
+\<img src="[https://img.shields.io/badge/GitHub-Yogesh--w7-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Yogesh--w7-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>
+\</a>
+
+\<a href="[https://github.com/Yogesh-w7/AORA](https://github.com/Yogesh-w7/AORA)">
+\<img src="[https://img.shields.io/badge/PROJECT-AORA-0284C7?style=for-the-badge&logo=github](https://img.shields.io/badge/PROJECT-AORA-0284C7?style=for-the-badge\&logo=github)" alt="Project Repository"/>
+\</a>
+
+\<br/>\<br/>
+
+\<sub>Exploring the intersection of conversational AI, healthcare education, multilingual speech technology and interactive 3D experiences.\</sub>
+
+\<br/>\<br/>
+
+\<a href="#aura">↑ Back to Top\</a>
+
+\</div>
