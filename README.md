@@ -44,12 +44,40 @@
 
   <br />
 
-  <a href="https://res.cloudinary.com/dyelgucps/image/upload/v1797849234/Screenshot_2026-03-22_101419_j56n2s.png" title="Click to view full-resolution screenshot">
+<div align="center">
+
+  <a href="https://res.cloudinary.com/dyelgucps/image/upload/v1797849234/Screenshot_2026-03-22_101419_j56n2s.png" title="Open full-resolution screenshot">
     <img src="https://res.cloudinary.com/dyelgucps/image/upload/w_900,f_auto,q_auto/v1797849234/Screenshot_2026-03-22_101419_j56n2s.png" alt="AURA Interactive 3D Interface" width="66%" />
   </a>
 
-  <br />
-  <sub><em>AURA — Interactive 3D healthcare interface featuring conversational AI, multilingual interaction, and synchronized avatar speech animation. (Click image for full resolution.)</em></sub>
+  <p>
+    <sub><em>AURA — Interactive 3D healthcare interface with conversational AI, multilingual speech, and synchronized avatar animation.</em></sub>
+  </p>
+
+  <p>
+    <a href="https://res.cloudinary.com/dyelgucps/image/upload/v1797849234/Screenshot_2026-03-22_101419_j56n2s.png">
+      <img src="https://img.shields.io/badge/VIEW-Full_Resolution-1E293B?style=flat-square" alt="View Full Resolution" />
+    </a>
+    <a href="https://res.cloudinary.com/dyelgucps/video/upload/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4">
+      <img src="https://img.shields.io/badge/WATCH-Live_Demo-0284C7?style=flat-square" alt="Watch Live Demo" />
+    </a>
+    <a href="#system-architecture">
+      <img src="https://img.shields.io/badge/EXPLORE-Architecture-059669?style=flat-square" alt="Explore Architecture" />
+    </a>
+  </p>
+
+  <details>
+    <summary><sub><strong>Inspect what powers this interface</strong></sub></summary>
+    <br />
+    <sub>
+      <strong>3D Avatar Viewport:</strong> Rendered with React, Three.js, and React Three Fiber with facial expressions and talking animations.<br />
+      <strong>Multilingual Input:</strong> Supports English, Hindi, and Hinglish text prompts plus image uploads up to 5 MB.<br />
+      <strong>Synchronized Speech:</strong> Backed by gTTS / Kokoro audio synthesis, FFmpeg processing, and Rhubarb mouth-cue timelines.
+    </sub>
+  </details>
+
+</div>
+
 
 </div>
 
@@ -83,105 +111,110 @@
 </table>
 
 > [!WARNING]
-> **Medical Disclaimer:** AURA is an experimental healthcare education project. It is **not clinically validated** and must not replace professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns. For emergencies in India, call **112**.
+> **Medical Disclaimer:** AURA is an experimental healthcare education project. It is **not clinically validated** and must not replace professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for medical concerns.
 
 ---
 
 ## Video Demonstrations
 
-<table>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <a href="https://res.cloudinary.com/dyelgucps/video/upload/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4">
-        <img src="https://res.cloudinary.com/dyelgucps/video/upload/so_2,w_600,f_jpg,q_auto/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4" alt="AURA Real Application Recording" width="100%" />
-      </a>
-      <br /><br />
-      <strong>Real Application Screen Recording</strong><br />
-      <sub>Live application interface, 3D avatar interaction, and conversational workflow.</sub>
-      <br /><br />
-      <a href="https://res.cloudinary.com/dyelgucps/video/upload/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4">
-        <img src="https://img.shields.io/badge/WATCH-Real_Application-0284C7?style=flat-square" alt="Watch Real Application" />
-      </a>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <a href="https://res.cloudinary.com/dyelgucps/video/upload/v1797928440/aura_fja96a.mp4">
-        <img src="https://res.cloudinary.com/dyelgucps/video/upload/so_2,w_600,f_jpg,q_auto/v1797928440/aura_fja96a.mp4" alt="AURA Product Presentation" width="100%" />
-      </a>
-      <br /><br />
-      <strong>AI-Generated Product Presentation</strong><br />
-      <sub>Concept showcase highlighting AURA's design and core capabilities.</sub>
-      <br /><br />
-      <a href="https://res.cloudinary.com/dyelgucps/video/upload/v1797928440/aura_fja96a.mp4">
-        <img src="https://img.shields.io/badge/WATCH-Product_Showcase-6D28D9?style=flat-square" alt="Watch Product Showcase" />
-      </a>
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+<details open>
+  <summary><strong>01  ·  Real Application Screen Recording</strong>  <sub>(Live App Walkthrough)</sub></summary>
+
+  <br />
+
+  <a href="https://res.cloudinary.com/dyelgucps/video/upload/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4">
+    <img src="https://res.cloudinary.com/dyelgucps/video/upload/so_2,w_900,f_jpg,q_auto/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4" alt="AURA Real Application Recording" width="76%" />
+  </a>
+
+  <p>
+    <sub>Walkthrough of the live AURA interface, interactive 3D avatar behavior, and end-to-end conversational workflow.</sub>
+  </p>
+
+  <a href="https://res.cloudinary.com/dyelgucps/video/upload/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4">
+    <img src="https://img.shields.io/badge/PLAY_VIDEO-Real_Application_Demo-0284C7?style=for-the-badge" alt="Play Real Application Demo" />
+  </a>
+
+  <br /><br />
+</details>
+
+<details>
+  <summary><strong>02  ·  Product Presentation</strong>  <sub>(AI-Generated Concept Showcase)</sub></summary>
+
+  <br />
+
+  <a href="https://res.cloudinary.com/dyelgucps/video/upload/v1797928440/aura_fja96a.mp4">
+    <img src="https://res.cloudinary.com/dyelgucps/video/upload/so_2,w_900,f_jpg,q_auto/v1797928440/aura_fja96a.mp4" alt="AURA Product Presentation" width="76%" />
+  </a>
+
+  <p>
+    <sub>Concept presentation introducing AURA's visual design, multilingual speech vision, and core capabilities.</sub>
+  </p>
+
+  <a href="https://res.cloudinary.com/dyelgucps/video/upload/v1797928440/aura_fja96a.mp4">
+    <img src="https://img.shields.io/badge/PLAY_VIDEO-Product_Showcase-6D28D9?style=for-the-badge" alt="Play Product Showcase" />
+  </a>
+
+  <br /><br />
+</details>
+
+</div>
 
 ---
 
-## Technology Stack
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 <div align="center">
 
-<p>
-  <strong>Core Languages</strong><br />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000" alt="JavaScript" title="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" title="Python" />
-</p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,js,threejs,nodejs,express,py,fastapi&perline=7" alt="React, JavaScript, Three.js, Node.js, Express, Python, FastAPI" />
+  </a>
 
-<table>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <strong>🎨 Frontend & 3D Experience</strong><br /><br />
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" title="React" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000" alt="JavaScript" title="JavaScript" />
-      <br />
-      <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" title="Three.js" />
-      <img src="https://img.shields.io/badge/React_Three_Fiber-20232A?style=for-the-badge&logo=react&logoColor=white" alt="React Three Fiber" title="React Three Fiber" />
-    </td>
-    <td align="center" width="50%" valign="top">
-      <strong>⚙️ Backend & API Services</strong><br /><br />
-      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" title="Node.js" />
-      <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" title="Express.js" />
-      <br />
-      <img src="https://img.shields.io/badge/Multer-8B5CF6?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Multer" title="Multer" />
-      <img src="https://img.shields.io/badge/REST_API-475569?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API" title="REST API" />
-      <img src="https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white" alt="Axios" title="Axios" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <strong>🧠 AI & Medical Processing</strong><br /><br />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" title="Python" />
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" title="FastAPI" />
-      <img src="https://img.shields.io/badge/Uvicorn-374151?style=for-the-badge&logo=gunicorn&logoColor=white" alt="Uvicorn" title="Uvicorn" />
-      <br />
-      <img src="https://img.shields.io/badge/Groq_API-F55036?style=for-the-badge" alt="Groq API" title="Groq API" />
-      <img src="https://img.shields.io/badge/Llama_3.1-0467DF?style=for-the-badge&logo=meta&logoColor=white" alt="Llama 3.1" title="Llama 3.1" />
-      <img src="https://img.shields.io/badge/Mixtral-6D28D9?style=for-the-badge" alt="Mixtral" title="Mixtral" />
-    </td>
-    <td align="center" width="50%" valign="top">
-      <strong>🎙️ Speech, Audio & Lip Synchronization</strong><br /><br />
-      <img src="https://img.shields.io/badge/gTTS-2563EB?style=for-the-badge&logo=googletranslate&logoColor=white" alt="gTTS" title="gTTS" />
-      <img src="https://img.shields.io/badge/Kokoro_TTS-6D28D9?style=for-the-badge&logo=python&logoColor=white" alt="Kokoro TTS" title="Kokoro TTS" />
-      <br />
-      <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg" title="FFmpeg" />
-      <img src="https://img.shields.io/badge/Rhubarb_Lip_Sync-BE185D?style=for-the-badge" alt="Rhubarb Lip Sync" title="Rhubarb Lip Sync" />
-    </td>
-  </tr>
-</table>
+  <br /><br />
 
-<p>
-  <strong>Supported Interaction Languages</strong><br />
-  <img src="https://img.shields.io/badge/English-1E293B?style=flat-square&logo=googletranslate&logoColor=38BDF8" alt="English" />
-  <img src="https://img.shields.io/badge/हिन्दी_(Hindi)-1E293B?style=flat-square&logo=googletranslate&logoColor=F59E0B" alt="Hindi" />
-  <img src="https://img.shields.io/badge/Hinglish-1E293B?style=flat-square&logo=googletranslate&logoColor=A78BFA" alt="Hinglish" />
-</p>
+  <p>
+    <strong>Frontend & 3D</strong><br />
+    <sub>
+      <img src="https://cdn.simpleicons.org/react/61DAFB" width="14" height="14" alt="React" /> React  · 
+      <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="14" height="14" alt="JavaScript" /> JavaScript  · 
+      <img src="https://cdn.simpleicons.org/threedotjs/888888" width="14" height="14" alt="Three.js" /> Three.js  · 
+      React Three Fiber
+    </sub>
+  </p>
+
+  <p>
+    <strong>Backend & APIs</strong><br />
+    <sub>
+      <img src="https://cdn.simpleicons.org/nodedotjs/339933" width="14" height="14" alt="Node.js" /> Node.js  · 
+      <img src="https://cdn.simpleicons.org/express/888888" width="14" height="14" alt="Express.js" /> Express.js  · 
+      <img src="https://cdn.simpleicons.org/axios/5A29E4" width="14" height="14" alt="Axios" /> Axios  · 
+      Multer  ·  REST API
+    </sub>
+  </p>
+
+  <p>
+    <strong>AI & Medical Service</strong><br />
+    <sub>
+      <img src="https://cdn.simpleicons.org/python/3776AB" width="14" height="14" alt="Python" /> Python  · 
+      <img src="https://cdn.simpleicons.org/fastapi/009688" width="14" height="14" alt="FastAPI" /> FastAPI  · 
+      <img src="https://cdn.simpleicons.org/meta/0467DF" width="14" height="14" alt="Llama 3.1" /> Llama 3.1  · 
+      Groq API  ·  Mixtral  ·  Uvicorn
+    </sub>
+  </p>
+
+  <p>
+    <strong>Speech & Lip-Sync</strong><br />
+    <sub>
+      <img src="https://cdn.simpleicons.org/ffmpeg/007808" width="14" height="14" alt="FFmpeg" /> FFmpeg  · 
+      gTTS  ·  Kokoro TTS  ·  Rhubarb Lip Sync
+    </sub>
+  </p>
 
 </div>
+
+
 
 > **Architecture Flow:** `React Frontend` → `Node.js / Express Gateway` → `Python / FastAPI Medical Service`, powered by `Groq LLM` inference and the `gTTS` / `Kokoro` + `FFmpeg` + `Rhubarb Lip Sync` speech pipeline.
 
@@ -336,8 +369,6 @@ flowchart LR
 ---
 
 ## ✦ Performance Benchmarks
-
-AURA was evaluated locally on a **Windows 11 development environment** across Python response generation, the full speech and lip-sync pipeline, and repeated-request stability.
 
 <table>
   <tr>
