@@ -161,8 +161,9 @@
       <td align="center" width="50%" valign="top">
         <h3><strong>AI & LLMs</strong></h3>
         <img src="https://img.shields.io/badge/Groq_API-EA580C?style=flat" alt="Groq API" />
-        <img src="https://img.shields.io/badge/Llama_3.1-0467DF?style=flat&logo=meta&logoColor=white" alt="Llama 3.1" />
-        <img src="https://img.shields.io/badge/Mixtral-6D28D9?style=flat" alt="Mixtral" />
+        <img src="https://img.shields.io/badge/openai%2Fgpt--oss--20b-10A37F?style=flat" alt="openai/gpt-oss-20b" />
+        <img src="https://img.shields.io/badge/qwen%2Fqwen3.8--27b-6D28D9?style=flat" alt="qwen/qwen3.8-27b" />
+
       </td>
       <td align="center" width="50%" valign="top">
         <h3><strong>Speech & Lip-Sync</strong></h3>
@@ -185,8 +186,8 @@
 
 | Role | Model ID |
 | :--- | :--- |
-| **Primary LLM** | `llama-3.1-8b-instant` |
-| **Fallback LLM** | `mixtral-8x7b-32768` |
+| **Primary LLM** | `openai/gpt-oss-20b` |
+| **Fallback LLM** | `qwen/qwen3.8-27b |
 
 <sub><em>Availability depends on Groq's current model catalogue and account access.</em></sub>
 
@@ -457,8 +458,8 @@ AURA/
 <summary><strong>Step 1 — Clone the repository</strong></summary>
 
 ```bash
-git clone [https://github.com/Yogesh-w7/AORA.git](https://github.com/Yogesh-w7/AORA.git)
-cd AORA
+git clone [https://github.com/Yogesh-w7/AURA.git](https://github.com/Yogesh-w7/AURA.git)
+cd AURA
 ```
 
 </details>
@@ -480,7 +481,7 @@ npm run dev
 Open a new terminal:
 
 ```bash
-cd AORA/backend
+cd AURA/backend
 npm install
 ```
 
@@ -490,8 +491,8 @@ Create `backend/.env`:
 PORT=3000
 GROQ_API_KEY=your_groq_api_key
 
-PRIMARY_MODEL=llama-3.1-8b-instant
-FALLBACK_MODEL=mixtral-8x7b-32768
+PRIMARY_MODEL=openai/gpt-oss-20b
+FALLBACK_MODEL=openai/gpt-oss-20b
 
 MEDICAL_API_URL=[http://127.0.0.1:8001](http://127.0.0.1:8001)
 KOKORO_PY_URL=[http://127.0.0.1:5002/tts](http://127.0.0.1:5002/tts)
@@ -514,7 +515,7 @@ node index.js
 Open another terminal:
 
 ```bash
-cd AORA/medical-backend
+cd AURA/medical-backend
 pip install -r requirements.txt
 python -m uvicorn medical_api:app --host 127.0.0.1 --port 8001
 ```
