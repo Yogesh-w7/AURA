@@ -10,24 +10,31 @@
     <strong>Conversational AI  ·  Multilingual Speech  ·  Phoneme-Based Lip-Sync  ·  Interactive 3D Avatar</strong>
   </p>
 
+<div align="center">
+
   <p>
-    <a href="https://res.cloudinary.com/dyelgucps/video/upload/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4">
-      <img src="https://img.shields.io/badge/REAL_DEMO-Application_Recording-0284C7?style=for-the-badge" alt="Watch Real Application Recording" />
-    </a>
-    <a href="https://res.cloudinary.com/dyelgucps/video/upload/v1797928440/aura_fja96a.mp4">
-      <img src="https://img.shields.io/badge/SHOWCASE-Product_Presentation-6D28D9?style=for-the-badge" alt="Watch Product Presentation" />
-    </a>
-    <a href="#quick-start">
-      <img src="https://img.shields.io/badge/SETUP-Local_Installation-059669?style=for-the-badge" alt="Local Installation" />
-    </a>
+    <a href="https://res.cloudinary.com/dyelgucps/video/upload/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4"><img src="https://img.shields.io/badge/REAL_DEMO-Application_Recording-0284C7?style=flat" alt="Watch Real Application Recording" /></a> 
+    <a href="https://res.cloudinary.com/dyelgucps/video/upload/v1797928440/aura_fja96a.mp4"><img src="https://img.shields.io/badge/SHOWCASE-Product_Presentation-6D28D9?style=flat" alt="Watch Product Presentation" /></a> 
+    <a href="#quick-start"><img src="https://img.shields.io/badge/SETUP-Local_Installation-059669?style=flat" alt="Local Installation" /></a>
   </p>
 
   <p>
-   <img src="https://img.shields.io/badge/Architecture-Full--Stack-2563EB?style=flat-square&logo=stackshare&logoColor=white" alt="Full Stack Architecture" />
-   <img src="https://img.shields.io/badge/AI_Integration-Groq_LLM-7C3AED?style=flat-square" alt="AI Integration" />
-   <img src="https://img.shields.io/badge/3D_Experience-Three.js-0F172A?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js 3D Experience" />
-   <img src="https://img.shields.io/badge/Project_Status-Experimental-F59E0B?style=flat-square" alt="Experimental Project" />
+    <img src="https://img.shields.io/badge/Architecture-Full--Stack-2563EB?style=flat&logo=stackshare&logoColor=white" alt="Full Stack Architecture" />
+    <img src="https://img.shields.io/badge/AI_Integration-Groq_LLM-7C3AED?style=flat" alt="AI Integration" />
+    <img src="https://img.shields.io/badge/3D_Experience-Three.js-0F172A?style=flat&logo=threedotjs&logoColor=white" alt="Three.js 3D Experience" />
+    <img src="https://img.shields.io/badge/Project_Status-Experimental-F59E0B?style=flat" alt="Experimental Project" />
   </p>
+
+  <p>
+    <img src="https://img.shields.io/badge/Languages-English_%7C_Hindi_%7C_Hinglish-D97706?style=flat" alt="Languages: English, Hindi, Hinglish" />
+    <img src="https://img.shields.io/badge/Speech_TTS-gTTS_%2B_Kokoro-0F766E?style=flat" alt="Speech TTS: gTTS and Kokoro" />
+    <img src="https://img.shields.io/badge/Lip--Sync-Rhubarb_JSON_Cues-BE185D?style=flat" alt="Rhubarb Lip-Sync JSON Cues" />
+    <img src="https://img.shields.io/badge/Medical_API-FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI Medical Service" />
+    <img src="https://img.shields.io/badge/Image_Upload-Up_to_5_MB-475569?style=flat" alt="Image Upload up to 5 MB" />
+  </p>
+
+</div>
+
 
   <br />
 
@@ -131,42 +138,43 @@
 ## Technology Stack
 
 <div align="center">
+
   <img src="https://skillicons.dev/icons?i=react,js,threejs,nodejs,express,py,fastapi&perline=7" alt="React, JavaScript, Three.js, Node.js, Express, Python, FastAPI" />
+
+  <br /><br />
+
+  <table align="center" width="100%">
+    <tr>
+      <td align="center" width="50%" valign="top">
+        <h3><strong>Frontend & 3D</strong></h3>
+        <img src="https://img.shields.io/badge/React_Three_Fiber-1E293B?style=flat&logo=react&logoColor=61DAFB" alt="React Three Fiber" />
+      </td>
+      <td align="center" width="50%" valign="top">
+        <h3><strong>Backend & APIs</strong></h3>
+        <img src="https://img.shields.io/badge/REST_API-334155?style=flat" alt="REST API" />
+        <img src="https://img.shields.io/badge/Axios-5A29E4?style=flat&logo=axios&logoColor=white" alt="Axios" />
+        <img src="https://img.shields.io/badge/Multer-7C3AED?style=flat" alt="Multer" />
+        <img src="https://img.shields.io/badge/Uvicorn-374151?style=flat" alt="Uvicorn" />
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="50%" valign="top">
+        <h3><strong>AI & LLMs</strong></h3>
+        <img src="https://img.shields.io/badge/Groq_API-EA580C?style=flat" alt="Groq API" />
+        <img src="https://img.shields.io/badge/Llama_3.1-0467DF?style=flat&logo=meta&logoColor=white" alt="Llama 3.1" />
+        <img src="https://img.shields.io/badge/Mixtral-6D28D9?style=flat" alt="Mixtral" />
+      </td>
+      <td align="center" width="50%" valign="top">
+        <h3><strong>Speech & Lip-Sync</strong></h3>
+        <img src="https://img.shields.io/badge/gTTS-2563EB?style=flat" alt="gTTS" />
+        <img src="https://img.shields.io/badge/Kokoro_TTS-6D28D9?style=flat" alt="Kokoro TTS" />
+        <img src="https://img.shields.io/badge/FFmpeg-15803D?style=flat&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
+        <img src="https://img.shields.io/badge/Rhubarb_Lip_Sync-BE185D?style=flat" alt="Rhubarb Lip Sync" />
+      </td>
+    </tr>
+  </table>
+
 </div>
-
-<br />
-
-<table>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <h3><strong>Frontend & 3D</strong></h3>
-      <img src="https://img.shields.io/badge/React_Three_Fiber-1E293B?style=flat&logo=react&logoColor=61DAFB" alt="React Three Fiber" />
-    </td>
-    <td align="center" width="50%" valign="top">
-      <h3><strong>Backend & APIs</strong></h3>
-      <img src="https://img.shields.io/badge/REST_API-334155?style=flat" alt="REST API" />
-      <img src="https://img.shields.io/badge/Axios-5A29E4?style=flat&logo=axios&logoColor=white" alt="Axios" />
-      <img src="https://img.shields.io/badge/Multer-7C3AED?style=flat" alt="Multer" />
-      <img src="https://img.shields.io/badge/Uvicorn-374151?style=flat" alt="Uvicorn" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <h3><strong>AI & LLMs</strong></h3>
-      <img src="https://img.shields.io/badge/Groq_API-EA580C?style=flat" alt="Groq API" />
-      <img src="https://img.shields.io/badge/Llama_3.1-0467DF?style=flat&logo=meta&logoColor=white" alt="Llama 3.1" />
-      <img src="https://img.shields.io/badge/Mixtral-6D28D9?style=flat" alt="Mixtral" />
-    </td>
-    <td align="center" width="50%" valign="top">
-      <h3><strong>Speech & Lip-Sync</strong></h3>
-      <img src="https://img.shields.io/badge/gTTS-2563EB?style=flat" alt="gTTS" />
-      <img src="https://img.shields.io/badge/Kokoro_TTS-6D28D9?style=flat" alt="Kokoro TTS" />
-      <img src="https://img.shields.io/badge/FFmpeg-15803D?style=flat&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
-      <img src="https://img.shields.io/badge/Rhubarb_Lip_Sync-BE185D?style=flat" alt="Rhubarb Lip Sync" />
-    </td>
-  </tr>
-</table>
-
 
 ---
 
