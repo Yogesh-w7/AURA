@@ -131,36 +131,42 @@
 ## Technology Stack
 
 <div align="center">
-
   <img src="https://skillicons.dev/icons?i=react,js,threejs,nodejs,express,py,fastapi&perline=7" alt="React, JavaScript, Three.js, Node.js, Express, Python, FastAPI" />
-
-  <br /><br />
-
-  <p>
-    <sub><strong>#FRONTEND & 3D</strong></sub> 
-    <img src="https://img.shields.io/badge/React_Three_Fiber-1E293B?style=flat&logo=react&logoColor=61DAFB" alt="React Three Fiber" />
-        
-    <sub><strong>BACKEND & APIs</strong></sub> 
-    <img src="https://img.shields.io/badge/REST_API-334155?style=flat" alt="REST API" />
-    <img src="https://img.shields.io/badge/Axios-5A29E4?style=flat&logo=axios&logoColor=white" alt="Axios" />
-    <img src="https://img.shields.io/badge/Multer-7C3AED?style=flat" alt="Multer" />
-    <img src="https://img.shields.io/badge/Uvicorn-374151?style=flat" alt="Uvicorn" />
-  </p>
-
-  <p>
-    <sub><strong>AI & LLMs</strong></sub> 
-    <img src="https://img.shields.io/badge/Groq_API-EA580C?style=flat" alt="Groq API" />
-    <img src="https://img.shields.io/badge/Llama_3.1-0467DF?style=flat&logo=meta&logoColor=white" alt="Llama 3.1" />
-    <img src="https://img.shields.io/badge/Mixtral-6D28D9?style=flat" alt="Mixtral" />
-        
-    <sub><strong>SPEECH & SYNC</strong></sub> 
-    <img src="https://img.shields.io/badge/gTTS-2563EB?style=flat" alt="gTTS" />
-    <img src="https://img.shields.io/badge/Kokoro_TTS-6D28D9?style=flat" alt="Kokoro TTS" />
-    <img src="https://img.shields.io/badge/FFmpeg-15803D?style=flat&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
-    <img src="https://img.shields.io/badge/Rhubarb_Lip_Sync-BE185D?style=flat" alt="Rhubarb Lip Sync" />
-  </p>
-
 </div>
+
+<br />
+
+<table>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <h3><strong>Frontend & 3D</strong></h3>
+      <img src="https://img.shields.io/badge/React_Three_Fiber-1E293B?style=flat&logo=react&logoColor=61DAFB" alt="React Three Fiber" />
+    </td>
+    <td align="center" width="50%" valign="top">
+      <h3><strong>Backend & APIs</strong></h3>
+      <img src="https://img.shields.io/badge/REST_API-334155?style=flat" alt="REST API" />
+      <img src="https://img.shields.io/badge/Axios-5A29E4?style=flat&logo=axios&logoColor=white" alt="Axios" />
+      <img src="https://img.shields.io/badge/Multer-7C3AED?style=flat" alt="Multer" />
+      <img src="https://img.shields.io/badge/Uvicorn-374151?style=flat" alt="Uvicorn" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <h3><strong>AI & LLMs</strong></h3>
+      <img src="https://img.shields.io/badge/Groq_API-EA580C?style=flat" alt="Groq API" />
+      <img src="https://img.shields.io/badge/Llama_3.1-0467DF?style=flat&logo=meta&logoColor=white" alt="Llama 3.1" />
+      <img src="https://img.shields.io/badge/Mixtral-6D28D9?style=flat" alt="Mixtral" />
+    </td>
+    <td align="center" width="50%" valign="top">
+      <h3><strong>Speech & Lip-Sync</strong></h3>
+      <img src="https://img.shields.io/badge/gTTS-2563EB?style=flat" alt="gTTS" />
+      <img src="https://img.shields.io/badge/Kokoro_TTS-6D28D9?style=flat" alt="Kokoro TTS" />
+      <img src="https://img.shields.io/badge/FFmpeg-15803D?style=flat&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
+      <img src="https://img.shields.io/badge/Rhubarb_Lip_Sync-BE185D?style=flat" alt="Rhubarb Lip Sync" />
+    </td>
+  </tr>
+</table>
+
 
 ---
 
@@ -413,7 +419,7 @@ Measures the complete text-to-speech and Rhubarb lip-sync generation workflow.
 <summary><strong>Toggle repository tree</strong></summary>
 
 ```text
-AORA/
+AURA/
 ├── frontend/               # React + Three.js interactive 3D avatar app
 │   ├── public/
 │   ├── src/
@@ -427,7 +433,6 @@ AORA/
 ├── medical-backend/        # Python FastAPI medical microservice
 │   ├── medical_api.py
 │   └── requirements.txt
-├── screenshots/            # Application UI screenshots
 ├── .gitignore
 └── README.md
 ```
@@ -506,27 +511,6 @@ pip install -r requirements.txt
 python -m uvicorn medical_api:app --host 127.0.0.1 --port 8001
 ```
 
-</details>
-
-<details>
-<summary><strong>Step 5 — Start Kokoro TTS (optional fallback)</strong></summary>
-
-If using Kokoro as the secondary TTS provider, run its Python service separately so it listens on:
-
-```text
-[http://127.0.0.1:5002/tts](http://127.0.0.1:5002/tts)
-```
-
-</details>
-
-<details>
-<summary><strong>Step 6 — Verify service health</strong></summary>
-
-Open `http://localhost:3000/health` in your browser to confirm backend status, connected services, and audio tool availability.
-
-</details>
-
-
 
 ---
 
@@ -572,8 +556,8 @@ Open `http://localhost:3000/health` in your browser to confirm backend status, c
     <a href="https://github.com/Yogesh-w7">
       <img src="https://img.shields.io/badge/GitHub-Yogesh--w7-181717?style=for-the-badge&logo=github" alt="GitHub Profile" />
     </a>
-    <a href="https://github.com/Yogesh-w7/AORA">
-      <img src="https://img.shields.io/badge/Repository-AORA-0284C7?style=for-the-badge&logo=github" alt="AURA Repository" />
+    <a href="https://github.com/Yogesh-w7/AURA">
+      <img src="https://img.shields.io/badge/Repository-AURA-0284C7?style=for-the-badge&logo=github" alt="AURA Repository" />
     </a>
   </p>
 
