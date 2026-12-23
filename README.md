@@ -147,12 +147,20 @@
     <tr>
       <td align="center" width="50%" valign="top">
         <h3><strong>Frontend & 3D</strong></h3>
+        <sub>Interactive avatar rendering & UI</sub>
+        <br /><br />
+        <img src="https://img.shields.io/badge/React-1E293B?style=flat&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/Three.js-0F172A?style=flat&logo=threedotjs&logoColor=white" alt="Three.js" />
+        <br />
         <img src="https://img.shields.io/badge/React_Three_Fiber-1E293B?style=flat&logo=react&logoColor=61DAFB" alt="React Three Fiber" />
       </td>
       <td align="center" width="50%" valign="top">
         <h3><strong>Backend & APIs</strong></h3>
+        <sub>Routing, uploads & service layer</sub>
+        <br /><br />
         <img src="https://img.shields.io/badge/REST_API-334155?style=flat" alt="REST API" />
         <img src="https://img.shields.io/badge/Axios-5A29E4?style=flat&logo=axios&logoColor=white" alt="Axios" />
+        <br />
         <img src="https://img.shields.io/badge/Multer-7C3AED?style=flat" alt="Multer" />
         <img src="https://img.shields.io/badge/Uvicorn-374151?style=flat" alt="Uvicorn" />
       </td>
@@ -160,15 +168,20 @@
     <tr>
       <td align="center" width="50%" valign="top">
         <h3><strong>AI & LLMs</strong></h3>
+        <sub>Inference & fallback model routing</sub>
+        <br /><br />
         <img src="https://img.shields.io/badge/Groq_API-EA580C?style=flat" alt="Groq API" />
+        <br />
         <img src="https://img.shields.io/badge/openai%2Fgpt--oss--20b-10A37F?style=flat" alt="openai/gpt-oss-20b" />
         <img src="https://img.shields.io/badge/qwen%2Fqwen3.8--27b-6D28D9?style=flat" alt="qwen/qwen3.8-27b" />
-
       </td>
       <td align="center" width="50%" valign="top">
         <h3><strong>Speech & Lip-Sync</strong></h3>
+        <sub>Audio synthesis & mouth-cue timelines</sub>
+        <br /><br />
         <img src="https://img.shields.io/badge/gTTS-2563EB?style=flat" alt="gTTS" />
         <img src="https://img.shields.io/badge/Kokoro_TTS-6D28D9?style=flat" alt="Kokoro TTS" />
+        <br />
         <img src="https://img.shields.io/badge/FFmpeg-15803D?style=flat&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
         <img src="https://img.shields.io/badge/Rhubarb_Lip_Sync-BE185D?style=flat" alt="Rhubarb Lip Sync" />
       </td>
@@ -178,6 +191,7 @@
 </div>
 
 ---
+
 
 
 
