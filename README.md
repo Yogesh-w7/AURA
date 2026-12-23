@@ -93,28 +93,42 @@
 
 <div align="center">
 
-  <a href="https://res.cloudinary.com/dyelgucps/video/upload/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4" title="Watch Real Application Recording">
-    <img src="https://res.cloudinary.com/dyelgucps/video/upload/so_2,c_fill,w_800,h_450,r_24,f_png,q_auto/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4" alt="AURA Real Application Recording" width="48%" />
+  <a href="https://res.cloudinary.com/dyelgucps/video/upload/v1797928440/aura_fja96a.mp4" title="Watch AI-Generated Product Presentation">
+    <img src="https://res.cloudinary.com/dyelgucps/video/upload/so_2,c_fill,w_800,h_450,r_24,f_png,q_auto/v1797928440/aura_fja96a.mp4" alt="AURA AI-Generated Product Presentation" width="48%" />
   </a>
     
-  <a href="https://res.cloudinary.com/dyelgucps/video/upload/v1797928440/aura_fja96a.mp4" title="Watch Product Presentation">
-    <img src="https://res.cloudinary.com/dyelgucps/video/upload/so_2,c_fill,w_800,h_450,r_24,f_png,q_auto/v1797928440/aura_fja96a.mp4" alt="AURA Product Presentation" width="48%" />
+  <a href="https://res.cloudinary.com/dyelgucps/video/upload/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4" title="Watch Real Application Recording">
+    <img src="https://res.cloudinary.com/dyelgucps/video/upload/so_2,c_fill,w_800,h_450,r_24,f_png,q_auto/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4" alt="AURA Real Application Recording" width="48%" />
   </a>
 
   <br /><br />
 
-  <a href="https://res.cloudinary.com/dyelgucps/video/upload/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4">
-    <img src="https://img.shields.io/badge/01_·_Real_Application_Demo-0284C7?style=flat" alt="Watch Real Application Demo" />
-  </a>
-          
   <a href="https://res.cloudinary.com/dyelgucps/video/upload/v1797928440/aura_fja96a.mp4">
-    <img src="https://img.shields.io/badge/02_·_Product_Presentation-6D28D9?style=flat" alt="Watch Product Presentation" />
+    <img src="https://img.shields.io/badge/01_·_AI_Product_Showcase-6D28D9?style=flat" alt="Watch AI Product Showcase" />
   </a>
+  <a href="https://res.cloudinary.com/dyelgucps/video/upload/v1797928440/aura_fja96a.mp4">
+    <img src="https://img.shields.io/badge/AI--Generated-1E293B?style=flat" alt="AI-Generated" />
+  </a>
+        
+  <a href="https://res.cloudinary.com/dyelgucps/video/upload/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4">
+    <img src="https://img.shields.io/badge/02_·_Real_Application_Demo-0284C7?style=flat" alt="Watch Real Application Demo" />
+  </a>
+  <a href="https://res.cloudinary.com/dyelgucps/video/upload/v1797928118/Screen_Recording_2026-12-20_171125_24371f3e_t0-25.4_rsovdd.mp4">
+    <img src="https://img.shields.io/badge/Live_Recording-1E293B?style=flat" alt="Live Recording" />
+  </a>
+
+  <p>
+    <img src="https://img.shields.io/badge/Format-16%3A9_HD-334155?style=flat" alt="16:9 HD Format" />
+    <img src="https://img.shields.io/badge/Audio-Multilingual_TTS-0F766E?style=flat" alt="Multilingual TTS" />
+    <img src="https://img.shields.io/badge/Avatar-3D_Interactive-047857?style=flat" alt="3D Interactive Avatar" />
+    <img src="https://img.shields.io/badge/Lip--Sync-Rhubarb_JSON_Cues-BE185D?style=flat" alt="Rhubarb Lip Sync" />
+    <img src="https://img.shields.io/badge/Workflow-End--to--End_Demo-D97706?style=flat" alt="End-to-End Demo" />
+  </p>
 
 </div>
 
-
 ---
+
 
 
 ## Technology Stack
