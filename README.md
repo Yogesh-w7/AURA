@@ -518,6 +518,8 @@ cd AORA/medical-backend
 pip install -r requirements.txt
 python -m uvicorn medical_api:app --host 127.0.0.1 --port 8001
 ```
+</details>
+
 
 
 ---
